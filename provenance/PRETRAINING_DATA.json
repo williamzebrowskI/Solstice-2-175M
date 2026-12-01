@@ -1,0 +1,177 @@
+{
+  "name": "deep44-prose80-python15-sql5-public-v1",
+  "nominal_token_mix": {
+    "dclm": 16,
+    "python": 15,
+    "sql": 5,
+    "web": 56,
+    "wiki": 8
+  },
+  "redistribution_note": "Wikipedia exhaustion redirects that share into eligible web and DCLM sources.",
+  "selection_counts": {
+    "python": {
+      "accepted": 6651513,
+      "benchmark_path": 42662,
+      "content_hash": 10525,
+      "credential_pattern": 610,
+      "encoding": 1410,
+      "length": 554944,
+      "oversized_line": 406,
+      "partition": 471110,
+      "python_syntax": 855500,
+      "recent_duplicate": 7,
+      "repetition": 7530,
+      "scanned": 8596217
+    },
+    "sql": {
+      "accepted": 1490845,
+      "benchmark_path": 1714,
+      "bulk_insert_dump": 55313,
+      "content_hash": 68262,
+      "credential_pattern": 107,
+      "encoding": 1903,
+      "length": 97144,
+      "no_sql_statement": 3744,
+      "oversized_line": 392,
+      "partition": 98438,
+      "recent_duplicate": 16,
+      "repetition": 8064,
+      "scanned": 1825942
+    }
+  },
+  "sources": [
+    {
+      "columns": [
+        "text",
+        "id"
+      ],
+      "config": "fineweb-edu-dedup",
+      "label": "web",
+      "license": "ODC-BY; preserve underlying source notices",
+      "repo": "HuggingFaceTB/smollm-corpus",
+      "revision": "3ba9d605774198c5868892d7a8deda78031a781f",
+      "split": "train",
+      "text_field": "text",
+      "weight": 56
+    },
+    {
+      "columns": [
+        "text",
+        "id",
+        "edu_int_score"
+      ],
+      "label": "dclm",
+      "license": "CC-BY-4.0",
+      "min_score": {
+        "field": "edu_int_score",
+        "value": 3
+      },
+      "repo": "HuggingFaceTB/dclm-edu",
+      "revision": "dbad8ad71224482740cd9c9d353591adbf62fe04",
+      "split": "train",
+      "text_field": "text",
+      "weight": 16
+    },
+    {
+      "columns": [
+        "text",
+        "id"
+      ],
+      "config": "en",
+      "label": "wiki",
+      "license": "CC-BY-SA-4.0 / GFDL",
+      "repo": "HuggingFaceFW/finewiki",
+      "revision": "8bd13e72e6a002407649b3e898535f42ceb1aeb9",
+      "split": "train",
+      "text_field": "text",
+      "weight": 8
+    },
+    {
+      "code_filter": {
+        "language": "Python",
+        "require_explicit_license": false
+      },
+      "columns": [
+        "blob_id",
+        "repo_name",
+        "path",
+        "src_encoding",
+        "length_bytes",
+        "int_score",
+        "detected_licenses",
+        "license_type",
+        "language",
+        "text",
+        "download_success"
+      ],
+      "config": "default",
+      "label": "python",
+      "license": "Original source repository licenses; preserve provenance and notices",
+      "min_score": {
+        "field": "int_score",
+        "value": 3
+      },
+      "repo": "hongliu9903/stack_edu_python",
+      "revision": "76eeb3eb59bbad948e4fbfae9f4e6159d6f8f376",
+      "split": "train",
+      "text_field": "text",
+      "upstream_config": "Python",
+      "upstream_repo": "HuggingFaceTB/stack-edu",
+      "upstream_revision": "eeec5caac5cc3758a18f1d3ba4416837a9ba814c",
+      "weight": 15
+    },
+    {
+      "additional_sources": [
+        {
+          "columns": [
+            "db_id",
+            "schema",
+            "sql",
+            "question",
+            "external_knowledge"
+          ],
+          "config": "default",
+          "renderer": "synsql-schema-query-v1",
+          "repo": "iNeil77/SynSQL-2.5M",
+          "revision": "56fed46215366defbbc3d7d13064349bbd990a8f",
+          "split": "train",
+          "upstream_repo": "seeklhy/SynSQL-2.5M",
+          "upstream_revision": "cca2c84cc3b41afa6b51534762a6a3a4a420baca"
+        }
+      ],
+      "code_filter": {
+        "language": "SQL",
+        "require_explicit_license": false
+      },
+      "columns": [
+        "blob_id",
+        "repo_name",
+        "path",
+        "src_encoding",
+        "length_bytes",
+        "int_score",
+        "detected_licenses",
+        "license_type",
+        "language",
+        "text",
+        "download_success"
+      ],
+      "config": "default",
+      "label": "sql",
+      "license": "Original source repository licenses; preserve provenance and notices",
+      "min_score": {
+        "field": "int_score",
+        "value": 3
+      },
+      "repo": "hongliu9903/stack_edu_sql",
+      "revision": "079ce8b93c0e83a767ee61af20b9de9931a7e07c",
+      "split": "train",
+      "text_field": "text",
+      "upstream_config": "SQL",
+      "upstream_repo": "HuggingFaceTB/stack-edu",
+      "upstream_revision": "eeec5caac5cc3758a18f1d3ba4416837a9ba814c",
+      "weight": 5
+    }
+  ],
+  "validation_fingerprint": "2e9444ddc7de3cf4685911d967c1ad605d9b8cfd9244f7039621e828bf088ffa"
+}

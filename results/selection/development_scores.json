@@ -1,0 +1,245 @@
+{
+  "scope": "Historical development evaluation summaries. The recorded aggregate determined selection before the public runs.",
+  "scores": {
+    "0": {
+      "added": {
+        "arc_easy": {
+          "items": 384,
+          "norm": 194,
+          "raw": 221
+        },
+        "piqa": {
+          "items": 384,
+          "norm": 252,
+          "raw": 257
+        }
+      },
+      "chat": {
+        "clean": 0,
+        "correct": {
+          "constraints": 0,
+          "dialogue": 0,
+          "missing": 0,
+          "reading": 0,
+          "science": 0,
+          "skills": 0
+        },
+        "counts": {
+          "constraints": 24,
+          "dialogue": 24,
+          "missing": 24,
+          "reading": 24,
+          "science": 24,
+          "skills": 24
+        },
+        "macro": 0.0
+      },
+      "choice_accuracy": 0.4036458333333333,
+      "choice_count": 384,
+      "choice_norm": 167,
+      "choice_raw": 143,
+      "clean": 0,
+      "constraint_dev_correct": 0,
+      "context_pairs_passed": 0,
+      "dialogue_tasks": 0,
+      "dialogues_passed": 0,
+      "direct_dev_passed": 0,
+      "draft_dev_correct": 0,
+      "format": {
+        "clean": 0,
+        "correct": {
+          "format": 0
+        },
+        "counts": {
+          "format": 48
+        },
+        "macro": 0.0
+      },
+      "four_composite": 0.3326822916666667,
+      "macro": 0.06433243815104166,
+      "meets_choice_floor": true,
+      "original_macro": 0.20182291666666666,
+      "passed_chat_gate": false
+    },
+    "2420": {
+      "added": {
+        "arc_easy": {
+          "items": 384,
+          "norm": 249,
+          "raw": 266
+        },
+        "piqa": {
+          "items": 384,
+          "norm": 256,
+          "raw": 263
+        }
+      },
+      "chat": {
+        "clean": 143,
+        "correct": {
+          "constraints": 14,
+          "dialogue": 15,
+          "missing": 12,
+          "reading": 4,
+          "science": 3,
+          "skills": 3
+        },
+        "counts": {
+          "constraints": 24,
+          "dialogue": 24,
+          "missing": 24,
+          "reading": 24,
+          "science": 24,
+          "skills": 24
+        },
+        "macro": 0.3541666666666667
+      },
+      "choice_accuracy": 0.5364583333333334,
+      "choice_count": 384,
+      "choice_norm": 216,
+      "choice_raw": 196,
+      "clean": 143,
+      "constraint_dev_correct": 15,
+      "context_pairs_passed": 4,
+      "dialogue_tasks": 3,
+      "dialogues_passed": 8,
+      "direct_dev_passed": 1,
+      "draft_dev_correct": 5,
+      "format": {
+        "clean": 37,
+        "correct": {
+          "format": 27
+        },
+        "counts": {
+          "format": 48
+        },
+        "macro": 0.5625
+      },
+      "four_composite": 0.5325520833333333,
+      "macro": 0.4777149153645833,
+      "meets_choice_floor": true,
+      "original_macro": 0.46614583333333337,
+      "passed_chat_gate": false
+    },
+    "2730": {
+      "added": {
+        "arc_easy": {
+          "items": 384,
+          "norm": 244,
+          "raw": 265
+        },
+        "piqa": {
+          "items": 384,
+          "norm": 259,
+          "raw": 263
+        }
+      },
+      "chat": {
+        "clean": 144,
+        "correct": {
+          "constraints": 18,
+          "dialogue": 18,
+          "missing": 16,
+          "reading": 3,
+          "science": 4,
+          "skills": 4
+        },
+        "counts": {
+          "constraints": 24,
+          "dialogue": 24,
+          "missing": 24,
+          "reading": 24,
+          "science": 24,
+          "skills": 24
+        },
+        "macro": 0.4375
+      },
+      "choice_accuracy": 0.546875,
+      "choice_count": 384,
+      "choice_norm": 220,
+      "choice_raw": 200,
+      "clean": 144,
+      "constraint_dev_correct": 15,
+      "context_pairs_passed": 4,
+      "dialogue_tasks": 2,
+      "dialogues_passed": 9,
+      "direct_dev_passed": 2,
+      "draft_dev_correct": 6,
+      "format": {
+        "clean": 34,
+        "correct": {
+          "format": 23
+        },
+        "counts": {
+          "format": 48
+        },
+        "macro": 0.4791666666666667
+      },
+      "four_composite": 0.5534375,
+      "macro": 0.48518592447916664,
+      "meets_choice_floor": true,
+      "original_macro": 0.4963541666666667,
+      "passed_chat_gate": false
+    },
+    "3020": {
+      "added": {
+        "arc_easy": {
+          "items": 384,
+          "norm": 250,
+          "raw": 266
+        },
+        "piqa": {
+          "items": 384,
+          "norm": 261,
+          "raw": 264
+        }
+      },
+      "chat": {
+        "clean": 144,
+        "correct": {
+          "constraints": 16,
+          "dialogue": 17,
+          "missing": 17,
+          "reading": 4,
+          "science": 4,
+          "skills": 3
+        },
+        "counts": {
+          "constraints": 24,
+          "dialogue": 24,
+          "missing": 24,
+          "reading": 24,
+          "science": 24,
+          "skills": 24
+        },
+        "macro": 0.42361111111111116
+      },
+      "choice_accuracy": 0.546875,
+      "choice_count": 384,
+      "choice_norm": 221,
+      "choice_raw": 199,
+      "clean": 144,
+      "constraint_dev_correct": 16,
+      "context_pairs_passed": 4,
+      "dialogue_tasks": 3,
+      "dialogues_passed": 9,
+      "direct_dev_passed": 3,
+      "draft_dev_correct": 6,
+      "format": {
+        "clean": 33,
+        "correct": {
+          "format": 26
+        },
+        "counts": {
+          "format": 48
+        },
+        "macro": 0.5416666666666666
+      },
+      "four_composite": 0.5547048611111112,
+      "macro": 0.5353078233506944,
+      "meets_choice_floor": true,
+      "original_macro": 0.4970486111111112,
+      "passed_chat_gate": false
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "model": "Solstice-2-175M",
+  "organization": "OpenSML",
+  "parameter_label": "175M",
+  "release_status": "research preview",
+  "repositories": {
+    "github": {
+      "role": "Native MLX code, documentation, training provenance, evaluation evidence",
+      "url": "https://github.com/williamzebrowskI/Solstice-2-175M"
+    },
+    "huggingface": {
+      "role": "Runnable package, merged FP32 weights, and exact tokenizer",
+      "url": "https://huggingface.co/OpenSML/Solstice-2-175M"
+    }
+  },
+  "weight_file": "model.safetensors",
+  "weight_sha256": "ac5dfb8ff92fac5c89b2f3f8fb7f962b19654e65363a1b9eaa7f599e80ef9cfa"
+}

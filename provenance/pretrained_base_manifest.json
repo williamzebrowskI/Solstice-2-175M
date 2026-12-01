@@ -1,0 +1,17 @@
+{
+  "files": {
+    "model.safetensors": {
+      "bytes": 696844252,
+      "sha256": "54d1827529b1e0f3d20cfd3657abf9dbdc5b2cf0861c1bce7c4c9daf7f39978c"
+    },
+    "model.safetensors.json": {
+      "bytes": 9476,
+      "sha256": "877e207689440acdf3baf16ece9087517f2664bbdd0b2ca8607dd38e13be2a03"
+    }
+  },
+  "format": "sml-benchmark-snapshot-v1",
+  "phase": "pretraining",
+  "source_bundle": "step_0610352_89e1c35e08b3",
+  "step": 610352,
+  "tokens": 80000057344
+}

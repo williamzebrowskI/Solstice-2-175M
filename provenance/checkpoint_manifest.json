@@ -1,0 +1,18 @@
+{
+  "files": {
+    "model.safetensors": {
+      "bytes": 696844242,
+      "sha256": "ac5dfb8ff92fac5c89b2f3f8fb7f962b19654e65363a1b9eaa7f599e80ef9cfa"
+    },
+    "model.safetensors.json": {
+      "bytes": 1149,
+      "sha256": "6c653a524ea4f3674693058245006836e65c98d65b6b0078003eb65b063316bb"
+    }
+  },
+  "format": "sml-benchmark-snapshot-v1",
+  "parent_step": 610352,
+  "phase": "SFT",
+  "source_bundle": "experiment-8-step-3020",
+  "step": 3020,
+  "tokens": 3627241
+}

@@ -1,0 +1,30 @@
+{
+  "checkpoint": "experiment-8-step-3020",
+  "compute_precision": "float32",
+  "context_limit": 2048,
+  "format": "opensml-native-chat-v1",
+  "model": {
+    "attention_impl": "vanilla",
+    "bias": false,
+    "ce_impl": "reference",
+    "d_model": 576,
+    "ffn_impl": "reference",
+    "loss_dtype": "float32",
+    "max_seq_len": 2048,
+    "mlp_multiple_of": 256,
+    "mlp_ratio": 4.0,
+    "n_heads": 9,
+    "n_kv_heads": 3,
+    "n_layers": 44,
+    "qk_norm": true,
+    "vocab_size": 32000
+  },
+  "model_id": "OpenSML/Solstice-2-175M",
+  "model_name": "Solstice-2-175M",
+  "organization": "OpenSML",
+  "parameter_label": "175M",
+  "parameters": 174202432,
+  "serialization": "explicit-ids-assistant-mask-v1",
+  "tokenizer_fingerprint": "1194292c6d906ac19e6f01c6ad2b42825143fad426a22aa8856d903776701ecb",
+  "weight_sha256": "ac5dfb8ff92fac5c89b2f3f8fb7f962b19654e65363a1b9eaa7f599e80ef9cfa"
+}

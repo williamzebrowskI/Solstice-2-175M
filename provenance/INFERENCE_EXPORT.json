@@ -1,0 +1,14 @@
+{
+  "dtype": "F32",
+  "model_sha256": "ac5dfb8ff92fac5c89b2f3f8fb7f962b19654e65363a1b9eaa7f599e80ef9cfa",
+  "parameters": 174202432,
+  "parent_sha256": "54d1827529b1e0f3d20cfd3657abf9dbdc5b2cf0861c1bce7c4c9daf7f39978c",
+  "parent_stage": "step_0610352_89e1c35e08b3",
+  "plan_sha256": "24e8ab6166dbd6523f5477274927041d01288920d169ef5f58ff8bd3d94657ef",
+  "precision": "FP32 parent export plus FP32 adapter masters",
+  "source_bundle": "experiment-8-step-3020",
+  "source_metadata_sha256": "6c653a524ea4f3674693058245006836e65c98d65b6b0078003eb65b063316bb",
+  "stage": "experiment-8",
+  "tensors": 354,
+  "weights_published_as": "model.safetensors"
+}

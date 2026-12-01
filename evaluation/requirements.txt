@@ -1,0 +1,7 @@
+datasets==4.5.0
+pyarrow==23.0.0
+absl-py==2.1.0
+immutabledict==4.2.0
+joblib==1.4.2
+langdetect==1.0.9
+nltk==3.9.1

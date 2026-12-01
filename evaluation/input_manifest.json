@@ -1,0 +1,49 @@
+{
+  "format": "opensml-frozen-benchmark-inputs-v1",
+  "tasks": {
+    "arc_easy": {
+      "path": "allenai/ai2_arc",
+      "name": "ARC-Easy",
+      "split": "test",
+      "revision": "210d026faf9955653af8916fad021475a3f00453",
+      "expected_examples": 2376
+    },
+    "arc_challenge": {
+      "path": "allenai/ai2_arc",
+      "name": "ARC-Challenge",
+      "split": "test",
+      "revision": "210d026faf9955653af8916fad021475a3f00453",
+      "expected_examples": 1172
+    },
+    "piqa": {
+      "path": "baber/piqa",
+      "name": null,
+      "split": "validation",
+      "revision": "142f6d7367fd9877f0fb3b5734ea6a545f54cdd1",
+      "expected_examples": 1838
+    },
+    "hellaswag": {
+      "path": "Rowan/hellaswag",
+      "name": null,
+      "split": "validation",
+      "revision": "218ec52e09a7e7462a5400043bb9a69a41d06b76",
+      "expected_examples": 10042
+    }
+  },
+  "files": {
+    "ifeval_inputs.json": "4b4361c919e4483bf2d9135f0fb84b3edc6673454972518a6f95d09e00e240d1",
+    "ifeval_inputs.sha256.json": "501160470cb0f9f3f06ed853d1107cb819ab8f8295220cb2ccae0f065b267bdb",
+    "piqa/state.json": "5d5ec9ed901d2dd37f59710d99e0edca6054d0348353e6d77e00c83def80d6d7",
+    "piqa/dataset_info.json": "31c9e213dabcddecf56b98d96f1841fe92db557af7744fca54cee3f49c30466e",
+    "piqa/data-00000-of-00001.arrow": "6e14731c78016adc6a5738d661111f5cb4c6bce461c454561eb66be4abc39222",
+    "arc_challenge/state.json": "e34d926a0c2dd4fd12499db6c8ca7e89d466537ce6666706e1be8132dc216ec4",
+    "arc_challenge/dataset_info.json": "c09ba64f3dfc8a8aef66999512ccf01b56a27c7a498b369a2c6709594197e35e",
+    "arc_challenge/data-00000-of-00001.arrow": "e56914301ff03032cabc30b284e0e8d612cc56bac7b6a5ab4e7f35b31d6c3e32",
+    "arc_easy/state.json": "cc9383950e0e6a587a7e5b3bbb221af9712246275e78ec0008185f061e2d0ee6",
+    "arc_easy/dataset_info.json": "488c39f170aa5f4a019c057137c7032b2420de2c3f20d2fbfc85a02824cb682c",
+    "arc_easy/data-00000-of-00001.arrow": "8d1f615aaf6fd5256003a72e33b24394a8460806b59e11fe7e6586a9b6642f71",
+    "hellaswag/state.json": "bc2ff2f1e9d843e10f9cd1c45e7dd5c2cbfb8dd56c010ef80c8fd69919ebf174",
+    "hellaswag/dataset_info.json": "e9f08aac73774313725cbc688fad233366d3d85b81b5813bef54ab0c3f0db5d4",
+    "hellaswag/data-00000-of-00001.arrow": "fdd100245fae28e387869527dd0b8af1a0a931f7cf364abaf6f3138de7f0d27b"
+  }
+}

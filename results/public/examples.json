@@ -1,0 +1,43 @@
+{
+  "model": "Solstice-2-175M",
+  "temperature": 0,
+  "weight_sha256": "ac5dfb8ff92fac5c89b2f3f8fb7f962b19654e65363a1b9eaa7f599e80ef9cfa",
+  "examples": [
+    {
+      "messages": [
+        {
+          "role": "user",
+          "content": "Name the largest continent. Give just the name."
+        }
+      ],
+      "max_new_tokens": 32,
+      "response": "The largest continent is the world's landmass, which is made up of the five continents.",
+      "stop_reason": "turn_end",
+      "output_tokens": 19
+    },
+    {
+      "messages": [
+        {
+          "role": "user",
+          "content": "A blue mug is on the top shelf and a red mug is on the bottom shelf. What color is the mug on the bottom shelf? Give just the color."
+        }
+      ],
+      "max_new_tokens": 32,
+      "response": "red",
+      "stop_reason": "turn_end",
+      "output_tokens": 1
+    },
+    {
+      "messages": [
+        {
+          "role": "user",
+          "content": "Explain how a bookmark helps, in one sentence."
+        }
+      ],
+      "max_new_tokens": 48,
+      "response": "A bookmark helps you keep track of your reading. It keeps you organized and helps you find the right book at the right time.",
+      "stop_reason": "turn_end",
+      "output_tokens": 27
+    }
+  ]
+}

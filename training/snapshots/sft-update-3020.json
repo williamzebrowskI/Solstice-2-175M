@@ -1,0 +1,120 @@
+{
+  "files": {
+    "data.py": {
+      "file": "training/source_blobs/a3da02c81cd6e9f4429fdbe8f1eb13246c817234a1935cc5d675c4d7ce8860b8.py",
+      "original_sha256": "a3da02c81cd6e9f4429fdbe8f1eb13246c817234a1935cc5d675c4d7ce8860b8",
+      "packaged_sha256": "a3da02c81cd6e9f4429fdbe8f1eb13246c817234a1935cc5d675c4d7ce8860b8",
+      "sanitized": false
+    },
+    "experiment_3.py": {
+      "file": "training/source_blobs/e3082605776d734ec0f25ca982d0426c78d95654a2944fc03f6d6201cafee231.py",
+      "original_sha256": "e3082605776d734ec0f25ca982d0426c78d95654a2944fc03f6d6201cafee231",
+      "packaged_sha256": "e3082605776d734ec0f25ca982d0426c78d95654a2944fc03f6d6201cafee231",
+      "sanitized": false
+    },
+    "experiment_4.py": {
+      "file": "training/source_blobs/ce777d1169ccc06ca5e015ce18c0e897d778f951a047365fced0484e7b6fd8a5.py",
+      "original_sha256": "ce777d1169ccc06ca5e015ce18c0e897d778f951a047365fced0484e7b6fd8a5",
+      "packaged_sha256": "ce777d1169ccc06ca5e015ce18c0e897d778f951a047365fced0484e7b6fd8a5",
+      "sanitized": false
+    },
+    "experiment_4_format.py": {
+      "file": "training/source_blobs/1610890c8cb350a8a378c6515e6b65631c04fc901f8ac19d9442e16da30a4ec6.py",
+      "original_sha256": "1610890c8cb350a8a378c6515e6b65631c04fc901f8ac19d9442e16da30a4ec6",
+      "packaged_sha256": "1610890c8cb350a8a378c6515e6b65631c04fc901f8ac19d9442e16da30a4ec6",
+      "sanitized": false
+    },
+    "experiment_5_conversations.py": {
+      "file": "training/source_blobs/e69dc03c9d1283968b30970bc76b4a2bbb3918ff7a4e013994d2e21c807cc7c3.py",
+      "original_sha256": "e69dc03c9d1283968b30970bc76b4a2bbb3918ff7a4e013994d2e21c807cc7c3",
+      "packaged_sha256": "e69dc03c9d1283968b30970bc76b4a2bbb3918ff7a4e013994d2e21c807cc7c3",
+      "sanitized": false
+    },
+    "experiment_6.py": {
+      "file": "training/source_blobs/5dc68bedfb7f1d5179bdd599b56117cc5e76e07f11328fd882b1f656e491c3ba.py",
+      "original_sha256": "5dc68bedfb7f1d5179bdd599b56117cc5e76e07f11328fd882b1f656e491c3ba",
+      "packaged_sha256": "5dc68bedfb7f1d5179bdd599b56117cc5e76e07f11328fd882b1f656e491c3ba",
+      "sanitized": false
+    },
+    "experiment_7.py": {
+      "file": "training/source_blobs/f1628e59724e4b9b8206e5b5a74ef202ff8a7751cb717ba5d567888bd04ec072.py",
+      "original_sha256": "f1628e59724e4b9b8206e5b5a74ef202ff8a7751cb717ba5d567888bd04ec072",
+      "packaged_sha256": "f1628e59724e4b9b8206e5b5a74ef202ff8a7751cb717ba5d567888bd04ec072",
+      "sanitized": false
+    },
+    "experiment_7_contrast.py": {
+      "file": "training/source_blobs/ba3fb0d9bcae049d4f97447f4b044126d8ccf230ece84177cad3db8da44dc582.py",
+      "original_sha256": "ba3fb0d9bcae049d4f97447f4b044126d8ccf230ece84177cad3db8da44dc582",
+      "packaged_sha256": "ba3fb0d9bcae049d4f97447f4b044126d8ccf230ece84177cad3db8da44dc582",
+      "sanitized": false
+    },
+    "experiment_7_data.py": {
+      "file": "training/source_blobs/5a0e1340dced37cf2e0eb91660e9f0403e2d55ad867586df7863adf96b5d1c7a.py",
+      "original_sha256": "5a0e1340dced37cf2e0eb91660e9f0403e2d55ad867586df7863adf96b5d1c7a",
+      "packaged_sha256": "5a0e1340dced37cf2e0eb91660e9f0403e2d55ad867586df7863adf96b5d1c7a",
+      "sanitized": false
+    },
+    "experiment_7_drafts.py": {
+      "file": "training/source_blobs/7ad4331f733366a8ed2921687d5f8f1a167e674dde0a1f39dcd3fbc161364723.py",
+      "original_sha256": "7ad4331f733366a8ed2921687d5f8f1a167e674dde0a1f39dcd3fbc161364723",
+      "packaged_sha256": "7ad4331f733366a8ed2921687d5f8f1a167e674dde0a1f39dcd3fbc161364723",
+      "sanitized": false
+    },
+    "experiment_7_expanded.py": {
+      "file": "training/source_blobs/e634fa73dc27b5c02f7c7e82f5918db2ee623306337e65475241aa8bf03b21b4.py",
+      "original_sha256": "e634fa73dc27b5c02f7c7e82f5918db2ee623306337e65475241aa8bf03b21b4",
+      "packaged_sha256": "e634fa73dc27b5c02f7c7e82f5918db2ee623306337e65475241aa8bf03b21b4",
+      "sanitized": false
+    },
+    "experiment_7_first_drafts.py": {
+      "file": "training/source_blobs/552698d8f0eab9ba028df6d0fae9eb94515645bb7056cdda42e107ff038db278.py",
+      "original_sha256": "552698d8f0eab9ba028df6d0fae9eb94515645bb7056cdda42e107ff038db278",
+      "packaged_sha256": "552698d8f0eab9ba028df6d0fae9eb94515645bb7056cdda42e107ff038db278",
+      "sanitized": false
+    },
+    "experiment_7_role_transfer.py": {
+      "file": "training/source_blobs/b1cd8fda9d8e6afe3131354fcd4517420ab29023defa9d544ca180be4b7d2ff1.py",
+      "original_sha256": "b1cd8fda9d8e6afe3131354fcd4517420ab29023defa9d544ca180be4b7d2ff1",
+      "packaged_sha256": "b1cd8fda9d8e6afe3131354fcd4517420ab29023defa9d544ca180be4b7d2ff1",
+      "sanitized": false
+    },
+    "experiment_8.py": {
+      "file": "training/source_blobs/ce0a70462f425000431960a6daae08e84de838d80b073b0248d050fd5a6d0de5.py",
+      "original_sha256": "ce0a70462f425000431960a6daae08e84de838d80b073b0248d050fd5a6d0de5",
+      "packaged_sha256": "ce0a70462f425000431960a6daae08e84de838d80b073b0248d050fd5a6d0de5",
+      "sanitized": false
+    },
+    "experiment_8_human.py": {
+      "file": "training/source_blobs/d703fa8b2f4e15c62a49df1807acf77230b52063b32a8cf72d9fea2ec777ea46.py",
+      "original_sha256": "d703fa8b2f4e15c62a49df1807acf77230b52063b32a8cf72d9fea2ec777ea46",
+      "packaged_sha256": "d703fa8b2f4e15c62a49df1807acf77230b52063b32a8cf72d9fea2ec777ea46",
+      "sanitized": false
+    },
+    "experiment_8_retry.py": {
+      "file": "training/source_blobs/813c37a75b78f95553a88be154f34a5a58155b5a301cbca725399a98bce237ec.py",
+      "original_sha256": "813c37a75b78f95553a88be154f34a5a58155b5a301cbca725399a98bce237ec",
+      "packaged_sha256": "813c37a75b78f95553a88be154f34a5a58155b5a301cbca725399a98bce237ec",
+      "sanitized": false
+    },
+    "instruction_data.py": {
+      "file": "training/source_blobs/dc153f65ba5cc64132bc1d658990ea6472d3954766861dbb3a6eade79a2eb3cb.py",
+      "original_sha256": "dc153f65ba5cc64132bc1d658990ea6472d3954766861dbb3a6eade79a2eb3cb",
+      "packaged_sha256": "dc153f65ba5cc64132bc1d658990ea6472d3954766861dbb3a6eade79a2eb3cb",
+      "sanitized": false
+    },
+    "instruction_train.py": {
+      "file": "training/source_blobs/e515192ca3901c6fb0a5fc0d8a7f02ce153fa7ccdffd733f3f0dbfacb1c66c34.py",
+      "original_sha256": "e515192ca3901c6fb0a5fc0d8a7f02ce153fa7ccdffd733f3f0dbfacb1c66c34",
+      "packaged_sha256": "e515192ca3901c6fb0a5fc0d8a7f02ce153fa7ccdffd733f3f0dbfacb1c66c34",
+      "sanitized": false
+    },
+    "train.py": {
+      "file": "training/source_blobs/db9da6678be84149e7cb6a616878ed1ea7094274f77f8b6fbcb67c2095e522f5.py",
+      "original_sha256": "db9da6678be84149e7cb6a616878ed1ea7094274f77f8b6fbcb67c2095e522f5",
+      "packaged_sha256": "db9da6678be84149e7cb6a616878ed1ea7094274f77f8b6fbcb67c2095e522f5",
+      "sanitized": false
+    }
+  },
+  "format": "opensml-source-snapshot-v1",
+  "name": "sft-update-3020"
+}

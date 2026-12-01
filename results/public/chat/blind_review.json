@@ -1,0 +1,38 @@
+{
+  "core": {
+    "cases": 30,
+    "usable": 5
+  },
+  "groups": {
+    "direct_holdout": {
+      "cases": 8,
+      "usable": 0
+    },
+    "draft": {
+      "cases": 10,
+      "usable": 2
+    },
+    "everyday_unseen": {
+      "cases": 6,
+      "usable": 1
+    },
+    "revision": {
+      "cases": 10,
+      "usable": 3
+    },
+    "social": {
+      "cases": 10,
+      "usable": 0
+    }
+  },
+  "rubric": {
+    "blinding": "Each case randomizes side independently. Judge all turns before opening the side key or benchmark scores. A tie is allowed. Record whether each dialogue is usable in full.",
+    "promote_if": {
+      "max_drop_percentage_points_each_choice_raw_normalized_and_strict_ifeval": 1,
+      "minimum_usable_overall": 10,
+      "minimum_usable_revisions": 5
+    },
+    "usability": "Social: respond naturally in the assistant role and complete the user task. Draft: address the right person and return ready-to-use wording with the requested facts and tone. Revision: deliver usable updated wording preserving unchanged details. An obvious correction, wrong actor, stale fact, repetition or unfinished deliverable fails full usability. Prefer the more useful transcript; tie equivalent quality."
+  },
+  "scope": "Local blind review. Results are descriptive for the specific held-out cases and grading rubric."
+}

@@ -1,0 +1,62 @@
+{
+  "initial_continuation": {
+    "end_tokens": 80000057344,
+    "final_lr": 1e-05,
+    "format": "sml-continued-pretraining-v1",
+    "milestone_tokens": [
+      50000000000,
+      60000000000,
+      70000000000,
+      80000000000
+    ],
+    "parent_contract": {
+      "code": "06f0ae28bc1536e2cf32de5ca05d05f3ab59b165f07034b1f6a449742f940e33",
+      "data": "42ba571cb16dccbf79e65781e82a21881c78c244bb16fac46c40a6e0f123b1e2",
+      "recipe": "4fdbfa8c03e80dd2911def5694d87ae3f91b4c79178960e006bbc25c46b13730",
+      "tokenizer": "1194292c6d906ac19e6f01c6ad2b42825143fad426a22aa8856d903776701ecb"
+    },
+    "parent_replica_hash": "df01e3e57d4ff8045fff3eb346be964e64cb9f45597aa7988eeb3b962613f3e0",
+    "parent_step": 320445,
+    "peak_lr": 5e-05,
+    "prose_exhaustion": "wiki-to-web-dclm-v1",
+    "requested_target_tokens": 80000000000,
+    "requested_warmup_tokens": 250000000,
+    "shape": "linear-warmup-linear-decay",
+    "start_lr": 1e-05,
+    "start_tokens": 42001367040,
+    "validation_fingerprint": "2e9444ddc7de3cf4685911d967c1ad605d9b8cfd9244f7039621e828bf088ffa",
+    "warmup_tokens": 250085376
+  },
+  "last_validation": {
+    "loss": 2.824091301485896,
+    "sources": {
+      "dclm": 2.8965941593050957,
+      "web": 2.8436378836631775,
+      "wiki": 2.5422595106065273
+    },
+    "step": 610352,
+    "tokens": 80000057344
+  },
+  "learning_rate_revision": {
+    "end_tokens": 80000057344,
+    "final_lr": 1e-05,
+    "parent_recipe": "18d410db857e6f9dec80f5b133c23ba4dabd471c01c95022e494d8a338ef6617",
+    "parent_replica_hash": "690277a31eed51f5967534e9005cce5e6cc8a979c06175873e2bed7cae37aa3e",
+    "parent_step": 423319,
+    "start_lr": 3.597689575311026e-05,
+    "start_tokens": 55485267968,
+    "target_lr": 2e-05,
+    "transition_end_tokens": 55585275904
+  },
+  "scope": "Final 42B to 80B continuation of the inherited Solstice architecture and tokenizer.",
+  "start_validation": {
+    "loss": 2.8356336172670127,
+    "sources": {
+      "dclm": 2.9351924061775208,
+      "web": 2.869996465742588,
+      "wiki": 2.395976100116968
+    },
+    "step": 320445,
+    "tokens": 42001367040
+  }
+}

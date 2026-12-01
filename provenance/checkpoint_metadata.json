@@ -1,0 +1,40 @@
+{
+  "compute_precision": "float32",
+  "inference_export": {
+    "parent_sha256": "54d1827529b1e0f3d20cfd3657abf9dbdc5b2cf0861c1bce7c4c9daf7f39978c",
+    "parent_stage": "step_0610352_89e1c35e08b3",
+    "plan_sha256": "24e8ab6166dbd6523f5477274927041d01288920d169ef5f58ff8bd3d94657ef",
+    "precision": "FP32 parent export plus FP32 adapter masters",
+    "stage": "experiment-8"
+  },
+  "pretraining_step": 610352,
+  "pretraining_tokens": 80000057344,
+  "recipe": {
+    "model": {
+      "attention_impl": "fast",
+      "bias": false,
+      "ce_impl": "metal",
+      "d_model": 576,
+      "ffn_impl": "packed-metal",
+      "loss_dtype": "float32",
+      "max_seq_len": 2048,
+      "mlp_multiple_of": 256,
+      "mlp_ratio": 4.0,
+      "n_heads": 9,
+      "n_kv_heads": 3,
+      "n_layers": 44,
+      "qk_norm": true,
+      "vocab_size": 32000
+    }
+  },
+  "sft_contract": {
+    "format": "opensml-grounded-sft-contract-v1",
+    "tokenizer": "1194292c6d906ac19e6f01c6ad2b42825143fad426a22aa8856d903776701ecb"
+  },
+  "sft_stage": 1,
+  "source_step": 610352,
+  "source_tokens": 80000057344,
+  "step": 3020,
+  "tokens": 3627241,
+  "training_kind": "sft"
+}

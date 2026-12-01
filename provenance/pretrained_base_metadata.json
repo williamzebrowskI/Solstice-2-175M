@@ -1,0 +1,26 @@
+{
+  "inference_export": {
+    "precision": "exact FP32 optimizer masters",
+    "source_bundle": "step_0610352_89e1c35e08b3",
+    "source_optimizer_sha256": "0bca64078edd3574bb3725d8ff5c8988d074b75e974b82562955a2bb3361ba64"
+  },
+  "model": {
+    "attention_impl": "fast",
+    "bias": false,
+    "ce_impl": "metal",
+    "d_model": 576,
+    "ffn_impl": "packed-metal",
+    "loss_dtype": "float32",
+    "max_seq_len": 2048,
+    "mlp_multiple_of": 256,
+    "mlp_ratio": 4.0,
+    "n_heads": 9,
+    "n_kv_heads": 3,
+    "n_layers": 44,
+    "qk_norm": true,
+    "vocab_size": 32000
+  },
+  "step": 610352,
+  "tokens": 80000057344,
+  "upstream_metadata_sha256": "877e207689440acdf3baf16ece9087517f2664bbdd0b2ca8607dd38e13be2a03"
+}

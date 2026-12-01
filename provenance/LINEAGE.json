@@ -1,0 +1,27 @@
+{
+  "model": "Solstice-2-175M",
+  "parameter_label": "175M",
+  "parameters": 174202432,
+  "pretraining": {
+    "end_step": 610352,
+    "end_tokens": 80000057344,
+    "from_step": 320445,
+    "from_tokens": 42001367040,
+    "parent_fp32_sha256": "54d1827529b1e0f3d20cfd3657abf9dbdc5b2cf0861c1bce7c4c9daf7f39978c",
+    "source_bundle": "step_0610352_89e1c35e08b3"
+  },
+  "release_weight_sha256": "ac5dfb8ff92fac5c89b2f3f8fb7f962b19654e65363a1b9eaa7f599e80ef9cfa",
+  "stages": [
+    {
+      "frozen_training_mix_sha256": "d9baa845f1db016156053033988e3f2b8354fc7bde377e062590cc5b43646c78",
+      "model_sha256": "ac5dfb8ff92fac5c89b2f3f8fb7f962b19654e65363a1b9eaa7f599e80ef9cfa",
+      "name": "Experiment 8 SFT",
+      "scheduled_sft_tokens": 3627241,
+      "selected_updates": 3020,
+      "stage": 1,
+      "training_plan_sha256": "24e8ab6166dbd6523f5477274927041d01288920d169ef5f58ff8bd3d94657ef"
+    }
+  ],
+  "tokenizer_fingerprint": "1194292c6d906ac19e6f01c6ad2b42825143fad426a22aa8856d903776701ecb",
+  "weight_lineage_note": "The fine-tune initialized directly from the final 80B pretrained checkpoint. The two auxiliary teachers shaped training losses without providing initialization weights."
+}

@@ -1,0 +1,73 @@
+{
+  "adapter": {
+    "alpha": 64,
+    "dropout": 0,
+    "ffn_alpha": 32,
+    "ffn_rank": 16,
+    "layers": "all",
+    "method": "lora",
+    "rank": 32,
+    "targets": [
+      "attn.qkv_proj",
+      "attn.proj",
+      "ffn.gate_up",
+      "ffn.down"
+    ],
+    "trainable_token_ids": [
+      2,
+      3
+    ]
+  },
+  "batch": "12 questions or 8 conversations",
+  "chat_distillation": "Agreement-filtered Experiment 4 chat teacher.",
+  "checkpoints": [
+    2420,
+    2730,
+    3020
+  ],
+  "choice_distillation": "Gold native ranking and answer token loss, plus KL to stage two when its raw answer is correct.",
+  "counts": {
+    "added_dev_per_task": 384,
+    "added_questions": {
+      "arc_easy": 1200,
+      "piqa": 4320
+    },
+    "chat_presentations": 5760,
+    "dialogue_pool": {
+      "edits": 438,
+      "grounding": 1288,
+      "natural": 512,
+      "social": 240
+    },
+    "extra_dialogue_presentations": 1152,
+    "format_batches": 128,
+    "native_replay_batches": 0,
+    "new_authored_examples": {
+      "first_drafts": 1280,
+      "human_chat": 640,
+      "paired_revisions": 1280,
+      "public_chat": 640,
+      "verified_constraints": 1280
+    },
+    "original_questions": 8640,
+    "questions": 14160,
+    "unique_chat": 5526
+  },
+  "data_sha256": "d9baa845f1db016156053033988e3f2b8354fc7bde377e062590cc5b43646c78",
+  "end_lr": 1.6e-05,
+  "lr_horizon_updates": 3020,
+  "parent": "54d1827529b1e0f3d20cfd3657abf9dbdc5b2cf0861c1bce7c4c9daf7f39978c",
+  "peak_lr": 0.0001,
+  "seed": 2911263,
+  "selection": "Use the same development criteria and three checkpoint updates as the previous round. Freeze selection before scoring the official benchmarks and blind chats.",
+  "task_supervision": [
+    "arc_easy",
+    "piqa"
+  ],
+  "teachers": {
+    "pretraining/runs/instruct-2/instruction/candidate": "5f0bc1c4070e87c770e9c6bb5100bbe4695afd597fc1683cf1be7d6df86f1d9b",
+    "pretraining/runs/solstice_80b_race_openbook/verified_transfer/candidate": "d5065c5fff1692de8af714a971b89701dd62637e8dde60c6a69fc7f1c8839af9"
+  },
+  "training": "Single SFT from the final 80B weights. Keep the existing choice, instruction and revision curriculum. Replace the 1280 additional stock dialogue and contrast examples with 1280 presentations of human-ranked OpenAssistant answers, one thread per unique example. Supervise only the final assistant reply on these rows.",
+  "updates": 3020
+}

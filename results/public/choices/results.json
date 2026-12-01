@@ -1,0 +1,111 @@
+{
+  "checkpoint": {
+    "files": {
+      "model.safetensors": {
+        "bytes": 696844242,
+        "sha256": "ac5dfb8ff92fac5c89b2f3f8fb7f962b19654e65363a1b9eaa7f599e80ef9cfa"
+      },
+      "model.safetensors.json": {
+        "bytes": 1149,
+        "sha256": "6c653a524ea4f3674693058245006836e65c98d65b6b0078003eb65b063316bb"
+      }
+    },
+    "format": "sml-benchmark-snapshot-v1",
+    "parent_step": 610352,
+    "phase": "SFT",
+    "source_bundle": "experiment-8-step-3020",
+    "step": 3020,
+    "tokens": 3627241
+  },
+  "datasets": {
+    "arc_challenge": {
+      "expected_examples": 1172,
+      "name": "ARC-Challenge",
+      "path": "allenai/ai2_arc",
+      "revision": "210d026faf9955653af8916fad021475a3f00453",
+      "split": "test"
+    },
+    "arc_easy": {
+      "expected_examples": 2376,
+      "name": "ARC-Easy",
+      "path": "allenai/ai2_arc",
+      "revision": "210d026faf9955653af8916fad021475a3f00453",
+      "split": "test"
+    },
+    "hellaswag": {
+      "expected_examples": 10042,
+      "name": null,
+      "path": "Rowan/hellaswag",
+      "revision": "218ec52e09a7e7462a5400043bb9a69a41d06b76",
+      "split": "validation"
+    },
+    "piqa": {
+      "expected_examples": 1838,
+      "name": null,
+      "path": "baber/piqa",
+      "revision": "142f6d7367fd9877f0fb3b5734ea6a545f54cdd1",
+      "split": "validation"
+    }
+  },
+  "format": "sml-choice-results-v1",
+  "results": {
+    "arc_challenge": {
+      "acc": 0.3660409556313993,
+      "acc_norm": 0.39761092150170646,
+      "complete": true,
+      "context_truncated_choices": 0,
+      "evaluated": 1172,
+      "expected": 1172
+    },
+    "arc_easy": {
+      "acc": 0.6982323232323232,
+      "acc_norm": 0.6965488215488216,
+      "complete": true,
+      "context_truncated_choices": 0,
+      "evaluated": 2376,
+      "expected": 2376
+    },
+    "hellaswag": {
+      "acc": 0.34773949412467636,
+      "acc_norm": 0.4204341764588727,
+      "complete": true,
+      "context_truncated_choices": 0,
+      "evaluated": 10042,
+      "expected": 10042
+    },
+    "piqa": {
+      "acc": 0.7002176278563657,
+      "acc_norm": 0.7018498367791077,
+      "complete": true,
+      "context_truncated_choices": 0,
+      "evaluated": 1838,
+      "expected": 1838
+    }
+  },
+  "runtime": {
+    "elapsed_seconds": 334.267510375008,
+    "last_observed_training_step": null,
+    "peak_rss_gib": 1.07757568359375,
+    "training_baseline_tokens_per_second": null
+  },
+  "settings": {
+    "batch_size": 4,
+    "chat_template": false,
+    "chunk_tokens": 128,
+    "compute_precision": "float32",
+    "device": "gpu",
+    "implementation": "native MLX; lm-eval-style task prompts; not harness-validated",
+    "limit_per_task": 0,
+    "mlx_enable_tf32": "default",
+    "num_fewshot": 0,
+    "scoring": "sum continuation log-likelihood; acc_norm divides by choice characters",
+    "weight_provenance": {
+      "parent_sha256": "54d1827529b1e0f3d20cfd3657abf9dbdc5b2cf0861c1bce7c4c9daf7f39978c",
+      "parent_stage": "step_0610352_89e1c35e08b3",
+      "plan_sha256": "24e8ab6166dbd6523f5477274927041d01288920d169ef5f58ff8bd3d94657ef",
+      "precision": "FP32 parent export plus FP32 adapter masters",
+      "stage": "experiment-8"
+    }
+  },
+  "status": "complete"
+}

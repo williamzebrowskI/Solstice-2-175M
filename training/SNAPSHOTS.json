@@ -1,0 +1,15 @@
+{
+  "pretrain-continuation": {
+    "files": 231,
+    "snapshot": "training/snapshots/pretrain-continuation.json"
+  },
+  "pretrain-lower-lr": {
+    "files": 232,
+    "snapshot": "training/snapshots/pretrain-lower-lr.json"
+  },
+  "sft-update-3020": {
+    "files": 19,
+    "scope": "Selected training implementation preserved as inspected during packaging. Requires original workspaces and data.",
+    "snapshot": "training/snapshots/sft-update-3020.json"
+  }
+}

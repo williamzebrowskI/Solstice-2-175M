@@ -1,0 +1,127 @@
+{
+  "answerability": {
+    "False": {
+      "answer_match": 6,
+      "answer_match_with_neutral_wrapper": 6,
+      "clean_response": 15,
+      "count": 15,
+      "empty": 0,
+      "natural_stop": 15,
+      "repeated": 0,
+      "strict_task_success": 6,
+      "token_limit": 0,
+      "unexpected_structure": 0
+    },
+    "True": {
+      "answer_match": 14,
+      "answer_match_with_neutral_wrapper": 14,
+      "clean_response": 15,
+      "count": 15,
+      "empty": 0,
+      "natural_stop": 15,
+      "repeated": 0,
+      "strict_task_success": 14,
+      "token_limit": 0,
+      "unexpected_structure": 0
+    }
+  },
+  "categories": {
+    "answerability": {
+      "answer_match": 20,
+      "answer_match_with_neutral_wrapper": 20,
+      "clean_response": 30,
+      "count": 30,
+      "empty": 0,
+      "natural_stop": 30,
+      "repeated": 0,
+      "strict_task_success": 20,
+      "token_limit": 0,
+      "unexpected_structure": 0
+    },
+    "conversation": {
+      "answer_match": 28,
+      "answer_match_with_neutral_wrapper": 28,
+      "clean_response": 30,
+      "count": 30,
+      "empty": 0,
+      "natural_stop": 30,
+      "repeated": 0,
+      "strict_task_success": 28,
+      "token_limit": 0,
+      "unexpected_structure": 0
+    },
+    "instructions": {
+      "answer_match": 13,
+      "answer_match_with_neutral_wrapper": 13,
+      "clean_response": 30,
+      "count": 30,
+      "empty": 0,
+      "natural_stop": 30,
+      "repeated": 0,
+      "strict_task_success": 13,
+      "token_limit": 0,
+      "unexpected_structure": 0
+    },
+    "knowledge": {
+      "answer_match": 14,
+      "answer_match_with_neutral_wrapper": 14,
+      "clean_response": 30,
+      "count": 30,
+      "empty": 0,
+      "natural_stop": 30,
+      "repeated": 0,
+      "strict_task_success": 14,
+      "token_limit": 0,
+      "unexpected_structure": 0
+    },
+    "reading": {
+      "answer_match": 26,
+      "answer_match_with_neutral_wrapper": 26,
+      "clean_response": 30,
+      "count": 30,
+      "empty": 0,
+      "natural_stop": 30,
+      "repeated": 0,
+      "strict_task_success": 26,
+      "token_limit": 0,
+      "unexpected_structure": 0
+    },
+    "reasoning": {
+      "answer_match": 14,
+      "answer_match_with_neutral_wrapper": 14,
+      "clean_response": 30,
+      "count": 30,
+      "empty": 0,
+      "natural_stop": 30,
+      "repeated": 0,
+      "strict_task_success": 14,
+      "token_limit": 0,
+      "unexpected_structure": 0
+    }
+  },
+  "caveat": "Answer match is conservative automatic scoring, not a complete semantic correctness judgment. Non-matching answers and open chat require review. Repetition detection is heuristic.",
+  "objective": {
+    "answer_match": 115,
+    "answer_match_with_neutral_wrapper": 115,
+    "clean_response": 180,
+    "count": 180,
+    "empty": 0,
+    "natural_stop": 180,
+    "repeated": 0,
+    "strict_task_success": 115,
+    "token_limit": 0,
+    "unexpected_structure": 0
+  },
+  "response_control_all": {
+    "answer_match": 115,
+    "answer_match_with_neutral_wrapper": 115,
+    "clean_response": 189,
+    "count": 192,
+    "empty": 0,
+    "natural_stop": 189,
+    "repeated": 3,
+    "strict_task_success": 115,
+    "token_limit": 3,
+    "unexpected_structure": 0
+  }
+}

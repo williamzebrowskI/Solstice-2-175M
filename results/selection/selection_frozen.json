@@ -1,0 +1,64 @@
+{
+  "dev": {
+    "added": {
+      "arc_easy": {
+        "items": 384,
+        "norm": 250,
+        "raw": 266
+      },
+      "piqa": {
+        "items": 384,
+        "norm": 261,
+        "raw": 264
+      }
+    },
+    "chat": {
+      "clean": 144,
+      "correct": {
+        "constraints": 16,
+        "dialogue": 17,
+        "missing": 17,
+        "reading": 4,
+        "science": 4,
+        "skills": 3
+      },
+      "counts": {
+        "constraints": 24,
+        "dialogue": 24,
+        "missing": 24,
+        "reading": 24,
+        "science": 24,
+        "skills": 24
+      },
+      "macro": 0.42361111111111116
+    },
+    "choice_accuracy": 0.546875,
+    "choice_count": 384,
+    "choice_norm": 221,
+    "choice_raw": 199,
+    "clean": 144,
+    "constraint_dev_correct": 16,
+    "context_pairs_passed": 4,
+    "dialogue_tasks": 3,
+    "dialogues_passed": 9,
+    "direct_dev_passed": 3,
+    "draft_dev_correct": 6,
+    "format": {
+      "clean": 33,
+      "correct": {
+        "format": 26
+      },
+      "counts": {
+        "format": 48
+      },
+      "macro": 0.5416666666666666
+    },
+    "four_composite": 0.5547048611111112,
+    "macro": 0.5353078233506944,
+    "meets_choice_floor": true,
+    "original_macro": 0.4970486111111112,
+    "passed_chat_gate": false
+  },
+  "model_sha256": "ac5dfb8ff92fac5c89b2f3f8fb7f962b19654e65363a1b9eaa7f599e80ef9cfa",
+  "step": 3020
+}

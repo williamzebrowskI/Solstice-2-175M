@@ -1,0 +1,145 @@
+{
+  "models": {
+    "OpenSML/OpenSML-150M": {
+      "choices": {
+        "arc_challenge": {
+          "acc": 0.2602,
+          "acc_norm": 0.2952
+        },
+        "arc_easy": {
+          "acc": 0.5665,
+          "acc_norm": 0.5543
+        },
+        "hellaswag": {
+          "acc": 0.3055,
+          "acc_norm": 0.3394
+        },
+        "piqa": {
+          "acc": 0.6453,
+          "acc_norm": 0.6409
+        }
+      },
+      "ifeval": {
+        "loose": {
+          "instruction_accuracy": 0.2578,
+          "prompt_accuracy": 0.1571
+        },
+        "strict": {
+          "instruction_accuracy": 0.253,
+          "prompt_accuracy": 0.1516
+        }
+      },
+      "model_card": "https://huggingface.co/OpenSML/OpenSML-150M/blob/7708682482f8c877c0793aed1af1064bf56db9ed/README.md",
+      "readme_sha256": "7edb9a16eaf1ef9232bf5eb3b82dd6a6e5df36fe63108d1525bce00777025bdc",
+      "revision": "7708682482f8c877c0793aed1af1064bf56db9ed"
+    },
+    "OpenSML/Solstice-1-175M": {
+      "choices": {
+        "arc_challenge": {
+          "acc": 0.2935153583617747,
+          "acc_norm": 0.30887372013651876,
+          "complete": true,
+          "context_truncated_choices": 0,
+          "evaluated": 1172,
+          "expected": 1172
+        },
+        "arc_easy": {
+          "acc": 0.6258417508417509,
+          "acc_norm": 0.6233164983164983,
+          "complete": true,
+          "context_truncated_choices": 0,
+          "evaluated": 2376,
+          "expected": 2376
+        },
+        "hellaswag": {
+          "acc": 0.3285202150965943,
+          "acc_norm": 0.39404501095399325,
+          "complete": true,
+          "context_truncated_choices": 0,
+          "evaluated": 10042,
+          "expected": 10042
+        },
+        "piqa": {
+          "acc": 0.6648531011969532,
+          "acc_norm": 0.6621327529923831,
+          "complete": true,
+          "context_truncated_choices": 0,
+          "evaluated": 1838,
+          "expected": 1838
+        }
+      },
+      "ifeval": {
+        "loose": {
+          "instruction_accuracy": 0.3249400479616307,
+          "instructions": 834,
+          "prompt_accuracy": 0.1922365988909427,
+          "prompts": 541
+        },
+        "strict": {
+          "instruction_accuracy": 0.3009592326139089,
+          "instructions": 834,
+          "prompt_accuracy": 0.17929759704251386,
+          "prompts": 541
+        }
+      },
+      "model_card": "https://huggingface.co/OpenSML/Solstice-1-175M",
+      "model_sha256": "7b2d8777040f05d8e0849acac4e45013b2de3d72145c363cd22825e80115c515",
+      "sources": {
+        "choices": "https://huggingface.co/OpenSML/Solstice-1-175M/blob/main/results/public/choices/results.json",
+        "ifeval": "https://huggingface.co/OpenSML/Solstice-1-175M/blob/main/results/public/ifeval/results.json"
+      }
+    },
+    "OpenSML/Solstice-2-175M": {
+      "choices": {
+        "arc_challenge": {
+          "acc": 0.3660409556313993,
+          "acc_norm": 0.39761092150170646,
+          "complete": true,
+          "context_truncated_choices": 0,
+          "evaluated": 1172,
+          "expected": 1172
+        },
+        "arc_easy": {
+          "acc": 0.6982323232323232,
+          "acc_norm": 0.6965488215488216,
+          "complete": true,
+          "context_truncated_choices": 0,
+          "evaluated": 2376,
+          "expected": 2376
+        },
+        "hellaswag": {
+          "acc": 0.34773949412467636,
+          "acc_norm": 0.4204341764588727,
+          "complete": true,
+          "context_truncated_choices": 0,
+          "evaluated": 10042,
+          "expected": 10042
+        },
+        "piqa": {
+          "acc": 0.7002176278563657,
+          "acc_norm": 0.7018498367791077,
+          "complete": true,
+          "context_truncated_choices": 0,
+          "evaluated": 1838,
+          "expected": 1838
+        }
+      },
+      "ifeval": {
+        "loose": {
+          "instruction_accuracy": 0.3489208633093525,
+          "instructions": 834,
+          "prompt_accuracy": 0.21626617375231053,
+          "prompts": 541
+        },
+        "strict": {
+          "instruction_accuracy": 0.33573141486810554,
+          "instructions": 834,
+          "prompt_accuracy": 0.20702402957486138,
+          "prompts": 541
+        }
+      },
+      "model_sha256": "ac5dfb8ff92fac5c89b2f3f8fb7f962b19654e65363a1b9eaa7f599e80ef9cfa"
+    }
+  },
+  "scope": "Solstice-2 results from the selected checkpoint. Prior scores sourced from public release artifacts and publisher cards."
+}

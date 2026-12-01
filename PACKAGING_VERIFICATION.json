@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "checked_weight_sha256": "ac5dfb8ff92fac5c89b2f3f8fb7f962b19654e65363a1b9eaa7f599e80ef9cfa",
+  "checks": [
+    "Strict native FP32 weight load",
+    "Parameter count",
+    "Tokenizer fingerprint",
+    "Tokenizer round trips and control-token isolation",
+    "Identical token IDs and stop reasons in two native greedy runs of each authored smoke prompt"
+  ],
+  "authored_prompts": 3,
+  "full_benchmark_rerun": false,
+  "environment": {
+    "machine": "arm64",
+    "python": "3.11.13",
+    "mlx": "0.32.3",
+    "numpy": "2.4.2",
+    "tokenizers": "0.22.2"
+  }
+}

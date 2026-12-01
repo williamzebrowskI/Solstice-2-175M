@@ -1,0 +1,78 @@
+{
+  "data_sha256": "d9baa845f1db016156053033988e3f2b8354fc7bde377e062590cc5b43646c78",
+  "evaluation_overlap": "ARC-Easy training is separated from ARC-Easy validation and test. PIQA training and development used distinct training-split subsets and held out the full validation split for publication. Multiple-choice SFT preparation screened question stems and answer sets against the held-out tasks. Broad pretraining overlap remains unmeasured.",
+  "scope": "Source accounts and counts. Raw training examples and local cache paths omitted.",
+  "train": {
+    "additional_replay_note": "The 3,020-update schedule also replays selected multiple-choice batches. Curriculum counts describe named pools and are not all unique items.",
+    "datasets": [
+      {
+        "config": "ARC-Easy",
+        "id": "allenai/ai2_arc",
+        "revision": "210d026faf9955653af8916fad021475a3f00453",
+        "role": "Additional choice supervision",
+        "split": "train"
+      },
+      {
+        "id": "baber/piqa",
+        "revision": "142f6d7367fd9877f0fb3b5734ea6a545f54cdd1",
+        "role": "Additional choice supervision",
+        "split": "train"
+      },
+      {
+        "config": "additional",
+        "id": "allenai/openbookqa",
+        "revision": "388097ea7776314e93a529163e0fea805b8a6454",
+        "role": "Multiple-choice replay",
+        "split": "train"
+      },
+      {
+        "configs": [
+          "middle",
+          "high"
+        ],
+        "id": "ehovy/race",
+        "revision": "2fec9fd81f1dc971569a9b729c43f2f0e6436637",
+        "role": "Multiple-choice replay",
+        "split": "train"
+      },
+      {
+        "cached_arrow_sha256": "9b7f0d56d12d479e0feec30e157cec2762fdca2ab2b72fe9905779e8a755d6f7",
+        "id": "allenai/sciq",
+        "role": "Multiple-choice replay",
+        "split": "train"
+      },
+      {
+        "id": "OpenAssistant/oasst1",
+        "revision": "fdf72ae0827c1cda404aff25b6603abec9e3399b",
+        "role": "640 filtered threads repeated to 1,280 presentations with final-assistant-turn-only supervision",
+        "split": "train"
+      },
+      {
+        "id": "HuggingFaceTB/smoltalk",
+        "revision": "5feaf2fd3ffca7c237fc38d1861bc30365d48ffa",
+        "role": "1,280 responses checked against measurable constraints",
+        "split": "train",
+        "subset": "smol-constraints"
+      },
+      {
+        "id": "HuggingFaceTB/smol-smoltalk",
+        "revision": "f73fe857d519ff6ac5af2ea67c4d3834da7b8bcc",
+        "role": "General and conversational SFT replay"
+      }
+    ],
+    "dialogue_example_counts": {
+      "first_drafts": 1280,
+      "human_chat": 640,
+      "paired_revisions": 1280,
+      "public_chat": 640,
+      "verified_constraints": 1280
+    },
+    "multiple_choice_presentations": {
+      "ARC-Easy train": 1200,
+      "OpenBookQA": 3600,
+      "PIQA train": 4320,
+      "RACE": 3200,
+      "SciQ": 1840
+    }
+  }
+}
