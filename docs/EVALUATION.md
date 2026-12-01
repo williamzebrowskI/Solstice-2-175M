@@ -1,6 +1,6 @@
 # Solstice-2-175M evaluation
 
-The weight file is Experiment 8 update 3,020 with SHA-256 `ac5dfb8ff92fac5c89b2f3f8fb7f962b19654e65363a1b9eaa7f599e80ef9cfa`. The evaluation receipts bind results to that export. [Machine-readable summary](../results/public/summary.json) · [Evaluation runner](../evaluation/README.md).
+The evaluations used the Solstice-2-175M weight file with SHA-256 `ac5dfb8ff92fac5c89b2f3f8fb7f962b19654e65363a1b9eaa7f599e80ef9cfa`. The evaluation receipts bind results to that export. [Machine-readable summary](../results/public/summary.json) · [Evaluation runner](../evaluation/README.md).
 
 ## Multiple-choice tasks
 

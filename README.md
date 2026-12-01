@@ -34,7 +34,7 @@ William Zebrowski · OpenSML · Research preview
 
 [Hugging Face model](https://huggingface.co/OpenSML/Solstice-2-175M) · [GitHub source](https://github.com/williamzebrowskI/Solstice-2-175M) · [Run guide](RUN_GUIDE.md) · [Technical report](docs/TECHNICAL_REPORT.md)
 
-Solstice-2-175M continues the Solstice pretraining lineage from 42.001B to 80.000B tokens, then applies one mixed supervised fine-tuning run. This package identifies **Experiment 8, update 3,020**, the checkpoint compared in the tables below. It is intended for research on small language models, reproducible local inference, and evaluation.
+Solstice-2-175M was fine-tuned from the final 80B pretrained checkpoint in one supervised training run. That checkpoint continued the Solstice pretraining lineage from 42.001B to 80.000B tokens. Solstice-2-175M is intended for research on small language models, reproducible local inference, and evaluation.
 
 | Property | Value |
 | --- | --- |

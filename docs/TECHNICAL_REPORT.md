@@ -2,7 +2,7 @@
 
 ## Release identity
 
-Solstice-2-175M is the merged FP32 export of Experiment 8 at update 3,020. Its immediate weight parent is the final 80B pretrained model. The 80B run continued the pretrained checkpoint at 42,001,367,040 tokens. Solstice-1's subsequent chat fine-tuning belongs to a separate branch. [Release lineage](../provenance/LINEAGE.json).
+Solstice-2-175M is the merged FP32 export of the selected fine-tuned checkpoint. Its immediate weight parent is the final 80B pretrained model. The 80B run continued the pretrained checkpoint at 42,001,367,040 tokens. Solstice-1's subsequent chat fine-tuning belongs to a separate branch. [Release lineage](../provenance/LINEAGE.json).
 
 | Artifact | SHA-256 |
 | --- | --- |
@@ -39,18 +39,18 @@ The configured continuation mix allocated 80% of tokens to prose, 15% to Python 
 
 One supervised fine-tuning run started from the final pretrained weights. It combined gold-answer likelihood and multiple-choice ranking, assistant-only conversation and instruction supervision, and paired revision examples. Agreement-filtered distribution-matching losses used reference checkpoints for selected targets.
 
-LoRA ran across all 44 blocks with attention rank 32 and alpha 64, feed-forward rank 16 and alpha 32, and zero adapter dropout. The chat boundary token rows with IDs 2 and 3 were also trainable. The peak learning rate was 1e-4, with an 8% linear warmup and cosine decay to 1.6e-5 over 3,020 updates. The release weights merge the learned updates into the original FP32 pretrained parent.
+LoRA ran across all 44 blocks with attention rank 32 and alpha 64, feed-forward rank 16 and alpha 32, and zero adapter dropout. The chat boundary token rows with IDs 2 and 3 were also trainable. The peak learning rate was 1e-4, with an 8% linear warmup and cosine decay to 1.6e-5 over 3,020 fine-tuning steps. The release weights merge the learned updates into the original FP32 pretrained parent.
 
 The retained curriculum included reading and science tasks, grounded responses, short dialogue, and revisions. This run added 1,280 checked SmolTalk instruction examples and 640 unique human-ranked OpenAssistant conversation threads. Each selected OpenAssistant thread was presented twice and only its final assistant reply contributed to the supervised loss on those rows.
 
-## Checkpoint selection
+## How we selected the release checkpoint
 
 The checkpoint decision used a fixed composite development panel of choice accuracy, dialogue behavior, draft completion, and instruction checks. The score is a weighted selection statistic.
 
-| Fine-tuning update | Development composite |
+| Fine-tuning steps | Development composite |
 | --- | ---: |
 | 2,420 | 0.47771 |
 | 2,730 | 0.48519 |
 | 3,020 | **0.53531** |
 
-The local evaluation plan selected update 3,020 before running the final four choice benchmarks, IFEval, and the blind chat comparison for this candidate. Earlier experiments informed curriculum design. [Evaluation protocol and limits](EVALUATION.md).
+The checkpoint at 3,020 fine-tuning steps scored highest on the development panel. We selected it before running the final four choice benchmarks, IFEval, and the blind chat comparison. Earlier experiments informed curriculum design. [Evaluation protocol and limits](EVALUATION.md).

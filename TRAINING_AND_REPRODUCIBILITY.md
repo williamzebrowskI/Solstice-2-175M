@@ -2,7 +2,7 @@
 
 ## Lineage and records
 
-The parent was the final pretrained checkpoint at update 610,352, which processed 80,000,057,344 token positions. The release is the merged FP32 export of one mixed supervised fine-tuning run from that parent. Update 3,020 was selected before its full benchmark run. [Exact lineage and hashes](provenance/LINEAGE.json) · [Training records](training/SNAPSHOTS.json).
+The parent was the final pretrained checkpoint at update 610,352, which processed 80,000,057,344 token positions. The release is the merged FP32 export of one mixed supervised fine-tuning run from that parent. We selected the fine-tuned checkpoint before running the full benchmarks. [Exact lineage and hashes](provenance/LINEAGE.json) · [Training records](training/SNAPSHOTS.json).
 
 The release records source dataset identifiers and revisions, pretraining schedules and validation summaries, adapter settings, and aggregate fine-tuning and evaluation results. The training archive is a record of the run. Recreating it requires the original streamed data state, retained preparation inputs, reference models for distillation, and matching software. Raw corpora, optimizer state, intermediate weights, and private evaluation material are excluded.
 
