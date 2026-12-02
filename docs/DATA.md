@@ -19,8 +19,6 @@ All listed sources used their training split. DCLM-Edu and the Stack-Edu code so
 | Source or task family | Role in training |
 | --- | --- |
 | [RACE](https://huggingface.co/datasets/ehovy/race), [OpenBookQA](https://huggingface.co/datasets/allenai/openbookqa), and [SciQ](https://huggingface.co/datasets/allenai/sciq) | 8,640 selected reading and science choice examples across the three training sets. SciQ also appears in grounded instruction tasks. |
-| [ARC Easy](https://huggingface.co/datasets/allenai/ai2_arc) | 1,200 training examples. A separate 384-item development subset came from validation. Final reported evaluation uses the test split. |
-| [PIQA](https://huggingface.co/datasets/baber/piqa) | 4,320 training examples. Another 384 disjoint training-split items served as internal development. Final reported evaluation uses the public validation split. |
 | [Smol-SmolTalk](https://huggingface.co/datasets/HuggingFaceTB/smol-smoltalk) and [SmolTalk](https://huggingface.co/datasets/HuggingFaceTB/smoltalk) | Filtered dialogue and formatting examples. The final run used 1,280 SmolTalk `smol-constraints` training examples with programmatically checked rules and a separate 32-example development panel from the test split. |
 | [OpenAssistant Conversations 1](https://huggingface.co/datasets/OpenAssistant/oasst1/commit/fdf72ae0827c1cda404aff25b6603abec9e3399b) | 640 short English threads from the training split. Review status, answer rank, quality and length filters guided selection. |
 | Authored and carried-forward examples | Short answers grounded in supplied text, missing-information cases, editing, dialogue, and paired original and revised drafts. |

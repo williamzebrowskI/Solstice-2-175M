@@ -17,8 +17,8 @@
       "sha256": "e6c8866b378ff81e611e5addcdcf498d4b7a7d216e0094fe81133fef4296b7df"
     },
     "README.md": {
-      "bytes": 6341,
-      "sha256": "04f8e97774651bc9afa72759264b42fa8a46f80a9a426ebe38412a7dee4e4135"
+      "bytes": 6034,
+      "sha256": "ab48931fc4110f80a441f7207a90be046218df321dfafe5948a9c80fcf9018b6"
     },
     "REPOSITORIES.json": {
       "bytes": 626,
@@ -73,12 +73,12 @@
       "sha256": "24e8ab6166dbd6523f5477274927041d01288920d169ef5f58ff8bd3d94657ef"
     },
     "docs/DATA.md": {
-      "bytes": 6068,
-      "sha256": "5a8997b9e3d39a9d9975b2cb8c2379670c73593db0ced6c41946ab1dded15a91"
+      "bytes": 5653,
+      "sha256": "9aa8a555711f225af6f77dd18a34b61453c87a8a3cf2659012f22a59d8590f80"
     },
     "docs/EVALUATION.md": {
-      "bytes": 6664,
-      "sha256": "1626f2ba4b58de7cd43d6253eee8f6a3254e9871a53b6248dcfc3c0e432ffece"
+      "bytes": 6104,
+      "sha256": "91209ed3acae61792ec5a28f1b2254274d4c82d93c8d00de321032564ec79e8a"
     },
     "docs/EXAMPLES.md": {
       "bytes": 2847,

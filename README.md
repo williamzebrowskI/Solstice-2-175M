@@ -66,7 +66,7 @@ Each cell shows **raw / character-normalized accuracy**, in percent. The full pu
 | PIQA | **70.13 / 70.02** | 66.49 / 66.21 | 64.53 / 64.09 |
 | HellaSwag | **34.69 / 42.30** | 32.85 / 39.40 | 30.55 / 33.94 |
 
-The first fine-tune included 1,200 ARC Easy training examples and 4,320 PIQA training examples. Each follow-up used 120 train-split answer continuations to preserve its starting model’s predictions. Final ARC scores use the test splits, and PIQA and HellaSwag use their validation splits. The evaluation report gives the split sizes, dataset revisions, and the 80B pretrained baseline. [Evaluation report](docs/EVALUATION.md)
+See the [evaluation report](docs/EVALUATION.md) for the scoring method, dataset splits, and the 80B pretrained baseline.
 
 | IFEval accuracy | Solstice-2-175M | Solstice-1-175M | OpenSML-150M |
 | --- | ---: | ---: | ---: |
