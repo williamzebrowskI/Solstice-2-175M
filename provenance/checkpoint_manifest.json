@@ -2,17 +2,16 @@
   "files": {
     "model.safetensors": {
       "bytes": 696844242,
-      "sha256": "ac5dfb8ff92fac5c89b2f3f8fb7f962b19654e65363a1b9eaa7f599e80ef9cfa"
+      "sha256": "262ffe66533226fe4d9b7455eea24d016a24a1588d7dba758d02c866a8089c50"
     },
     "model.safetensors.json": {
-      "bytes": 1149,
-      "sha256": "6c653a524ea4f3674693058245006836e65c98d65b6b0078003eb65b063316bb"
+      "bytes": 1398,
+      "sha256": "ca8707dd403e457d94e7e4e757e1fcce79bec7035d24975ce30237b6692ccbcd"
     }
   },
   "format": "sml-benchmark-snapshot-v1",
-  "parent_step": 610352,
+  "parent_step": 3020,
   "phase": "SFT",
-  "source_bundle": "experiment-8-step-3020",
-  "step": 3020,
-  "tokens": 3627241
+  "source_bundle": "balanced-revision-sft-step-60",
+  "step": 60
 }

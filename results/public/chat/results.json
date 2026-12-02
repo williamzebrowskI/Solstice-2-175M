@@ -39,18 +39,30 @@
       "unexpected_structure": 0
     },
     "conversation": {
-      "answer_match": 28,
-      "answer_match_with_neutral_wrapper": 28,
+      "answer_match": 24,
+      "answer_match_with_neutral_wrapper": 24,
       "clean_response": 30,
       "count": 30,
       "empty": 0,
       "natural_stop": 30,
       "repeated": 0,
-      "strict_task_success": 28,
+      "strict_task_success": 24,
       "token_limit": 0,
       "unexpected_structure": 0
     },
     "instructions": {
+      "answer_match": 11,
+      "answer_match_with_neutral_wrapper": 11,
+      "clean_response": 30,
+      "count": 30,
+      "empty": 0,
+      "natural_stop": 30,
+      "repeated": 0,
+      "strict_task_success": 11,
+      "token_limit": 0,
+      "unexpected_structure": 0
+    },
+    "knowledge": {
       "answer_match": 13,
       "answer_match_with_neutral_wrapper": 13,
       "clean_response": 30,
@@ -59,18 +71,6 @@
       "natural_stop": 30,
       "repeated": 0,
       "strict_task_success": 13,
-      "token_limit": 0,
-      "unexpected_structure": 0
-    },
-    "knowledge": {
-      "answer_match": 14,
-      "answer_match_with_neutral_wrapper": 14,
-      "clean_response": 30,
-      "count": 30,
-      "empty": 0,
-      "natural_stop": 30,
-      "repeated": 0,
-      "strict_task_success": 14,
       "token_limit": 0,
       "unexpected_structure": 0
     },
@@ -87,40 +87,40 @@
       "unexpected_structure": 0
     },
     "reasoning": {
-      "answer_match": 14,
-      "answer_match_with_neutral_wrapper": 14,
+      "answer_match": 12,
+      "answer_match_with_neutral_wrapper": 12,
       "clean_response": 30,
       "count": 30,
       "empty": 0,
       "natural_stop": 30,
       "repeated": 0,
-      "strict_task_success": 14,
+      "strict_task_success": 12,
       "token_limit": 0,
       "unexpected_structure": 0
     }
   },
   "caveat": "Answer match is conservative automatic scoring, not a complete semantic correctness judgment. Non-matching answers and open chat require review. Repetition detection is heuristic.",
   "objective": {
-    "answer_match": 115,
-    "answer_match_with_neutral_wrapper": 115,
+    "answer_match": 106,
+    "answer_match_with_neutral_wrapper": 106,
     "clean_response": 180,
     "count": 180,
     "empty": 0,
     "natural_stop": 180,
     "repeated": 0,
-    "strict_task_success": 115,
+    "strict_task_success": 106,
     "token_limit": 0,
     "unexpected_structure": 0
   },
   "response_control_all": {
-    "answer_match": 115,
-    "answer_match_with_neutral_wrapper": 115,
+    "answer_match": 106,
+    "answer_match_with_neutral_wrapper": 106,
     "clean_response": 189,
     "count": 192,
     "empty": 0,
     "natural_stop": 189,
     "repeated": 3,
-    "strict_task_success": 115,
+    "strict_task_success": 106,
     "token_limit": 3,
     "unexpected_structure": 0
   }

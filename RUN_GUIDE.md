@@ -1,6 +1,6 @@
 # Run Solstice-2-175M
 
-Use Python 3.11 on Apple Silicon macOS. The package includes the native MLX runner, pinned dependencies, and the original tokenizer. Verification used MLX 0.32.3, NumPy 2.4.2, and Tokenizers 0.22.2. Inference runs locally once the package and its dependencies are installed.
+Use Python 3.11 on Apple Silicon macOS. The package includes the native MLX runner, pinned dependencies, and the original tokenizer. The exact verification environment is recorded in [PACKAGING_VERIFICATION.json](PACKAGING_VERIFICATION.json). Inference runs locally once the package and its dependencies are installed.
 
 ```bash
 python3.11 -m venv .venv
@@ -30,6 +30,10 @@ For scripted conversations, pass a JSON list of message objects with `--messages
 ## Generation settings
 
 The default temperature is zero for greedy decoding. Use `--temperature 0.6 --seed 2026` for sampling. `--max-new-tokens` sets the output budget, and `--json` prints the model reply and inference metadata. Greedy decoding without a system prompt matches the generation strategy used in the evaluation package.
+
+For greetings and short questions, try this optional instruction in the local playground's **Prompt prefix** setting or as the first system message in a scripted chat.
+
+> Use clear, natural English with standard spelling and punctuation. Reply to greetings with a friendly greeting. Give a direct answer to each question.
 
 Stop reasons include `turn_end`, `document_end`, `token_limit`, and `unexpected_structure`. A natural stop measures turn completion. Check the reply separately for accuracy and instruction adherence.
 

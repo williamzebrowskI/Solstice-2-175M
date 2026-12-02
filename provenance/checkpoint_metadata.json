@@ -1,21 +1,27 @@
 {
   "compute_precision": "float32",
   "inference_export": {
-    "parent_sha256": "54d1827529b1e0f3d20cfd3657abf9dbdc5b2cf0861c1bce7c4c9daf7f39978c",
-    "parent_stage": "step_0610352_89e1c35e08b3",
-    "plan_sha256": "24e8ab6166dbd6523f5477274927041d01288920d169ef5f58ff8bd3d94657ef",
-    "precision": "FP32 parent export plus FP32 adapter masters",
-    "stage": "experiment-8"
+    "dtype": "F32",
+    "model_sha256": "262ffe66533226fe4d9b7455eea24d016a24a1588d7dba758d02c866a8089c50",
+    "parameters": 174202432,
+    "parent_sha256": "ac5dfb8ff92fac5c89b2f3f8fb7f962b19654e65363a1b9eaa7f599e80ef9cfa",
+    "parent_stage": "experiment-8-step-3020",
+    "plan_sha256": "d52eed3c3f0b6b3e8f15c2af1388b1a75633d20c41dd7aabe8a417903845793e",
+    "precision": "FP32 parent export plus merged FP32 attention deltas",
+    "source_bundle": "balanced-revision-sft-step-60",
+    "stage": "balanced-revision-sft",
+    "tensors": 354,
+    "weights_published_as": "model.safetensors"
   },
   "pretraining_step": 610352,
   "pretraining_tokens": 80000057344,
   "recipe": {
     "model": {
-      "attention_impl": "fast",
+      "attention_impl": "vanilla",
       "bias": false,
-      "ce_impl": "metal",
+      "ce_impl": "reference",
       "d_model": 576,
-      "ffn_impl": "packed-metal",
+      "ffn_impl": "reference",
       "loss_dtype": "float32",
       "max_seq_len": 2048,
       "mlp_multiple_of": 256,
@@ -31,10 +37,9 @@
     "format": "opensml-grounded-sft-contract-v1",
     "tokenizer": "1194292c6d906ac19e6f01c6ad2b42825143fad426a22aa8856d903776701ecb"
   },
-  "sft_stage": 1,
-  "source_step": 610352,
-  "source_tokens": 80000057344,
-  "step": 3020,
-  "tokens": 3627241,
+  "sft_stage": 2,
+  "source_step": 3020,
+  "source_tokens": 3627241,
+  "step": 60,
   "training_kind": "sft"
 }

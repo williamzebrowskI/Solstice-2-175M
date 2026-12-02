@@ -7,6 +7,11 @@
     "files": 232,
     "snapshot": "training/snapshots/pretrain-lower-lr.json"
   },
+  "sft-balanced-revision": {
+    "files": 3,
+    "scope": "Trainer, adapter and objective. Private data and evaluation fixtures are excluded.",
+    "snapshot": "training/snapshots/sft-balanced-revision.json"
+  },
   "sft-update-3020": {
     "files": 19,
     "scope": "Selected training implementation preserved as inspected during packaging. Requires original workspaces and data.",

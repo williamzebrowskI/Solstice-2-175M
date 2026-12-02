@@ -1,5 +1,5 @@
 {
-  "checkpoint": "experiment-8-step-3020",
+  "checkpoint": "balanced-revision-sft-step-60",
   "compute_precision": "float32",
   "context_limit": 2048,
   "format": "opensml-native-chat-v1",
@@ -26,5 +26,5 @@
   "parameters": 174202432,
   "serialization": "explicit-ids-assistant-mask-v1",
   "tokenizer_fingerprint": "1194292c6d906ac19e6f01c6ad2b42825143fad426a22aa8856d903776701ecb",
-  "weight_sha256": "ac5dfb8ff92fac5c89b2f3f8fb7f962b19654e65363a1b9eaa7f599e80ef9cfa"
+  "weight_sha256": "262ffe66533226fe4d9b7455eea24d016a24a1588d7dba758d02c866a8089c50"
 }

@@ -32,3 +32,8 @@ The run applied exact and normalized near-match filtering between tracked traini
 The RACE dataset card specifies non-commercial research use and includes restrictions on commercial use of contexts and derived data. The SciQ dataset card records CC BY-NC 3.0. These terms are material to reviewing distribution of the weights and downstream use. [RACE licensing information](https://huggingface.co/datasets/ehovy/race#licensing-information) · [SciQ dataset card](https://huggingface.co/datasets/allenai/sciq).
 
 The author-controlled source code and the weights are separate artifacts with separate terms. The package documents source identifiers and aggregate counts. Raw training examples, conversational source rows, and private evaluation prompts are excluded. Consult the pinned upstream versions and terms before reconstructing any training set.
+
+
+## Balanced revision stage
+
+The follow-up used 240 verified edits across five equally represented skills, 120 authored and checked instruction tasks, 60 replayed dialogue examples, and 120 continuations selected from the first fine-tune’s training pools. The continuation objective matched the first fine-tune’s token predictions. Revision supervision came from verified model answers and authored references. Development and held-out checks reserved separate scenarios. [Stage 2 data counts and fingerprints](../provenance/SFT_STAGE_2_DATA.json).

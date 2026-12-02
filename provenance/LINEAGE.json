@@ -10,7 +10,7 @@
     "parent_fp32_sha256": "54d1827529b1e0f3d20cfd3657abf9dbdc5b2cf0861c1bce7c4c9daf7f39978c",
     "source_bundle": "step_0610352_89e1c35e08b3"
   },
-  "release_weight_sha256": "ac5dfb8ff92fac5c89b2f3f8fb7f962b19654e65363a1b9eaa7f599e80ef9cfa",
+  "release_weight_sha256": "262ffe66533226fe4d9b7455eea24d016a24a1588d7dba758d02c866a8089c50",
   "stages": [
     {
       "frozen_training_mix_sha256": "d9baa845f1db016156053033988e3f2b8354fc7bde377e062590cc5b43646c78",
@@ -20,8 +20,17 @@
       "selected_updates": 3020,
       "stage": 1,
       "training_plan_sha256": "24e8ab6166dbd6523f5477274927041d01288920d169ef5f58ff8bd3d94657ef"
+    },
+    {
+      "frozen_training_mix_sha256": "6752a2a66a2628d81a5086291c0a785789731da99aafe5da75080a83e994f021",
+      "model_sha256": "262ffe66533226fe4d9b7455eea24d016a24a1588d7dba758d02c866a8089c50",
+      "name": "Balanced revision SFT",
+      "parent_sha256": "ac5dfb8ff92fac5c89b2f3f8fb7f962b19654e65363a1b9eaa7f599e80ef9cfa",
+      "selected_updates": 60,
+      "stage": 2,
+      "training_plan_sha256": "d52eed3c3f0b6b3e8f15c2af1388b1a75633d20c41dd7aabe8a417903845793e"
     }
   ],
   "tokenizer_fingerprint": "1194292c6d906ac19e6f01c6ad2b42825143fad426a22aa8856d903776701ecb",
-  "weight_lineage_note": "The fine-tune initialized directly from the final 80B pretrained checkpoint. The two auxiliary teachers shaped training losses without providing initialization weights."
+  "weight_lineage_note": "The first SFT initialized from the final 80B pretrained checkpoint. The balanced revision SFT initialized from the merged first SFT. A separate intermediate revision model generated candidate labels."
 }

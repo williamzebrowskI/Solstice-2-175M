@@ -2,11 +2,12 @@
 
 ## Release identity
 
-Solstice-2-175M is the merged FP32 export of the selected fine-tuned checkpoint. Its immediate weight parent is the final 80B pretrained model. The 80B run continued the pretrained checkpoint at 42,001,367,040 tokens. Solstice-1's subsequent chat fine-tuning belongs to a separate branch. [Release lineage](../provenance/LINEAGE.json).
+Solstice-2-175M is the merged FP32 export of the balanced revision fine-tune. Its immediate parent is the first supervised fine-tune of the final 80B pretrained model. The 80B run continued the pretrained checkpoint at 42,001,367,040 tokens. Solstice-1's subsequent chat fine-tuning belongs to a separate branch. [Release lineage](../provenance/LINEAGE.json).
 
 | Artifact | SHA-256 |
 | --- | --- |
-| Solstice-2-175M merged FP32 weights | `ac5dfb8ff92fac5c89b2f3f8fb7f962b19654e65363a1b9eaa7f599e80ef9cfa` |
+| Solstice-2-175M merged FP32 weights | `262ffe66533226fe4d9b7455eea24d016a24a1588d7dba758d02c866a8089c50` |
+| First supervised fine-tune | `ac5dfb8ff92fac5c89b2f3f8fb7f962b19654e65363a1b9eaa7f599e80ef9cfa` |
 | 80B pretrained FP32 parent | `54d1827529b1e0f3d20cfd3657abf9dbdc5b2cf0861c1bce7c4c9daf7f39978c` |
 | Tokenizer fingerprint | `1194292c6d906ac19e6f01c6ad2b42825143fad426a22aa8856d903776701ecb` |
 
@@ -37,9 +38,9 @@ The configured continuation mix allocated 80% of tokens to prose, 15% to Python 
 
 ## Post-training
 
-One supervised fine-tuning run started from the final pretrained weights. It combined gold-answer likelihood and multiple-choice ranking, assistant-only conversation and instruction supervision, and paired revision examples. Agreement-filtered distribution-matching losses used reference checkpoints for selected targets.
+The first supervised fine-tuning run started from the final pretrained weights. It combined gold-answer likelihood and multiple-choice ranking, assistant-only conversation and instruction supervision, and paired revision examples. Agreement-filtered distribution-matching losses used reference checkpoints for selected targets.
 
-LoRA ran across all 44 blocks with attention rank 32 and alpha 64, feed-forward rank 16 and alpha 32, and zero adapter dropout. The chat boundary token rows with IDs 2 and 3 were also trainable. The peak learning rate was 1e-4, with an 8% linear warmup and cosine decay to 1.6e-5 over 3,020 fine-tuning steps. The release weights merge the learned updates into the original FP32 pretrained parent.
+LoRA ran across all 44 blocks with attention rank 32 and alpha 64, feed-forward rank 16 and alpha 32, and zero adapter dropout. The chat boundary token rows with IDs 2 and 3 were also trainable. The peak learning rate was 1e-4, with an 8% linear warmup and cosine decay to 1.6e-5 over 3,020 fine-tuning steps. The first-stage weights merge the learned updates into the original FP32 pretrained parent.
 
 The retained curriculum included reading and science tasks, grounded responses, short dialogue, and revisions. This run added 1,280 checked SmolTalk instruction examples and 640 unique human-ranked OpenAssistant conversation threads. Each selected OpenAssistant thread was presented twice and only its final assistant reply contributed to the supervised loss on those rows.
 
@@ -53,4 +54,8 @@ The checkpoint decision used a fixed composite development panel of choice accur
 | 2,730 | 0.48519 |
 | 3,020 | **0.53531** |
 
-The checkpoint at 3,020 fine-tuning steps scored highest on the development panel. We selected it before running the final four choice benchmarks, IFEval, and the blind chat comparison. Earlier experiments informed curriculum design. [Evaluation protocol and limits](EVALUATION.md).
+The first-stage checkpoint at 3,020 updates scored highest on that development panel and became the parent for the balanced revision stage.
+
+The second stage used 240 revisions, 120 checked instruction tasks, 60 chat examples, and 120 train-split answer continuations. Dates, times, locations, quantities, and ownership each received 48 revision examples. An intermediate experimental checkpoint supplied 165 verified greedy answers and 41 verified sampled answers. Another 34 answers were authored and checked against the requested edit. The intermediate checkpoint contributed labels while initialization came from the first supervised fine-tune.
+
+The second stage trained attention LoRA with rank 8 and alpha 8 in the final 16 layers, with a peak learning rate of 3.5e-5 and a final rate of 1e-5. The loss combined final-assistant-turn cross-entropy with forward KL to the first fine-tune on train-split continuations. At update 60, correct responses on the fixed development set reached 49 of 64, up from 38 for the parent. We selected this checkpoint using the development set and then ran the full evaluation. [Evaluation protocol and limits](EVALUATION.md) · [Selection record](../results/selection/balanced_revision.json).

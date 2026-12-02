@@ -1,0 +1,30 @@
+{
+  "adapter_implementation_sha256": "89006313590f7e77f6db14ca9ddb5c0e92e9952b387b8289dc8b9f662509979a",
+  "alpha": 8,
+  "attention_layers": 16,
+  "checkpoint_steps": [
+    12,
+    24,
+    36,
+    48,
+    60
+  ],
+  "development_sha256": "9a4210731958978f3e4616f1f27f857f661c961cc87b6b4d21d696dc2d3d6452",
+  "final_lr": 1e-05,
+  "input_sha256": "d9baa845f1db016156053033988e3f2b8354fc7bde377e062590cc5b43646c78",
+  "objective": "Final assistant turn cross-entropy plus forward KL to the release on training continuations.",
+  "parent_sha256": "ac5dfb8ff92fac5c89b2f3f8fb7f962b19654e65363a1b9eaa7f599e80ef9cfa",
+  "peak_lr": 3.5e-05,
+  "rank": 8,
+  "retention_weight": 2.0,
+  "seed": 20261221,
+  "selection": "Highest number of correct development responses among candidates with at most 2 fewer natural stops than the release; tie-break by target NLL and then earlier checkpoint.",
+  "source_counts": {
+    "chat": 60,
+    "choice": 120,
+    "instruction": 120,
+    "revision": 240
+  },
+  "training_sha256": "6752a2a66a2628d81a5086291c0a785789731da99aafe5da75080a83e994f021",
+  "updates": 60
+}

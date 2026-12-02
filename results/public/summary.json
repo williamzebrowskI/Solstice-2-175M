@@ -1,41 +1,42 @@
 {
   "blind_review": {
-    "core": {
-      "cases": 30,
-      "usable": 5
-    },
-    "groups": {
-      "direct_holdout": {
-        "cases": 8,
-        "usable": 0
-      },
-      "draft": {
+    "by_family": {
+      "day": {
+        "balanced": 5,
         "cases": 10,
-        "usable": 2
+        "initial": 5
       },
-      "everyday_unseen": {
-        "cases": 6,
-        "usable": 1
-      },
-      "revision": {
+      "location": {
+        "balanced": 4,
         "cases": 10,
-        "usable": 3
+        "initial": 3
       },
-      "social": {
+      "perspective": {
+        "balanced": 3,
         "cases": 10,
-        "usable": 0
+        "initial": 3
+      },
+      "quantity": {
+        "balanced": 5,
+        "cases": 10,
+        "initial": 5
+      },
+      "time": {
+        "balanced": 5,
+        "cases": 10,
+        "initial": 2
       }
     },
-    "rubric": {
-      "blinding": "Each case randomizes side independently. Judge all turns before opening the side key or benchmark scores. A tie is allowed. Record whether each dialogue is usable in full.",
-      "promote_if": {
-        "max_drop_percentage_points_each_choice_raw_normalized_and_strict_ifeval": 1,
-        "minimum_usable_overall": 10,
-        "minimum_usable_revisions": 5
-      },
-      "usability": "Social: respond naturally in the assistant role and complete the user task. Draft: address the right person and return ready-to-use wording with the requested facts and tone. Revision: deliver usable updated wording preserving unchanged details. An obvious correction, wrong actor, stale fact, repetition or unfinished deliverable fails full usability. Prefer the more useful transcript; tie equivalent quality."
-    },
-    "scope": "Local blind review. Results are descriptive for the specific held-out cases and grading rubric."
+    "criterion": "Apply the change, preserve material details and perspective, and return a complete sendable message without contradictory fragments.",
+    "method": "Changed replies judged in unlabeled pairs before decoding. Identical replies inherit frozen prior judgments.",
+    "overall": {
+      "cases": 50,
+      "improved": 4,
+      "previous": 28,
+      "regressed": 0,
+      "release": 18,
+      "sft": 22
+    }
   },
   "chat": {
     "answerability": {
@@ -78,18 +79,30 @@
         "unexpected_structure": 0
       },
       "conversation": {
-        "answer_match": 28,
-        "answer_match_with_neutral_wrapper": 28,
+        "answer_match": 24,
+        "answer_match_with_neutral_wrapper": 24,
         "clean_response": 30,
         "count": 30,
         "empty": 0,
         "natural_stop": 30,
         "repeated": 0,
-        "strict_task_success": 28,
+        "strict_task_success": 24,
         "token_limit": 0,
         "unexpected_structure": 0
       },
       "instructions": {
+        "answer_match": 11,
+        "answer_match_with_neutral_wrapper": 11,
+        "clean_response": 30,
+        "count": 30,
+        "empty": 0,
+        "natural_stop": 30,
+        "repeated": 0,
+        "strict_task_success": 11,
+        "token_limit": 0,
+        "unexpected_structure": 0
+      },
+      "knowledge": {
         "answer_match": 13,
         "answer_match_with_neutral_wrapper": 13,
         "clean_response": 30,
@@ -98,18 +111,6 @@
         "natural_stop": 30,
         "repeated": 0,
         "strict_task_success": 13,
-        "token_limit": 0,
-        "unexpected_structure": 0
-      },
-      "knowledge": {
-        "answer_match": 14,
-        "answer_match_with_neutral_wrapper": 14,
-        "clean_response": 30,
-        "count": 30,
-        "empty": 0,
-        "natural_stop": 30,
-        "repeated": 0,
-        "strict_task_success": 14,
         "token_limit": 0,
         "unexpected_structure": 0
       },
@@ -126,64 +127,64 @@
         "unexpected_structure": 0
       },
       "reasoning": {
-        "answer_match": 14,
-        "answer_match_with_neutral_wrapper": 14,
+        "answer_match": 12,
+        "answer_match_with_neutral_wrapper": 12,
         "clean_response": 30,
         "count": 30,
         "empty": 0,
         "natural_stop": 30,
         "repeated": 0,
-        "strict_task_success": 14,
+        "strict_task_success": 12,
         "token_limit": 0,
         "unexpected_structure": 0
       }
     },
     "caveat": "Answer match is conservative automatic scoring, not a complete semantic correctness judgment. Non-matching answers and open chat require review. Repetition detection is heuristic.",
     "objective": {
-      "answer_match": 115,
-      "answer_match_with_neutral_wrapper": 115,
+      "answer_match": 106,
+      "answer_match_with_neutral_wrapper": 106,
       "clean_response": 180,
       "count": 180,
       "empty": 0,
       "natural_stop": 180,
       "repeated": 0,
-      "strict_task_success": 115,
+      "strict_task_success": 106,
       "token_limit": 0,
       "unexpected_structure": 0
     },
     "response_control_all": {
-      "answer_match": 115,
-      "answer_match_with_neutral_wrapper": 115,
+      "answer_match": 106,
+      "answer_match_with_neutral_wrapper": 106,
       "clean_response": 189,
       "count": 192,
       "empty": 0,
       "natural_stop": 189,
       "repeated": 3,
-      "strict_task_success": 115,
+      "strict_task_success": 106,
       "token_limit": 3,
       "unexpected_structure": 0
     }
   },
   "choices": {
     "arc_challenge": {
-      "acc": 0.3660409556313993,
-      "acc_norm": 0.39761092150170646,
+      "acc": 0.3643344709897611,
+      "acc_norm": 0.39419795221843,
       "complete": true,
       "context_truncated_choices": 0,
       "evaluated": 1172,
       "expected": 1172
     },
     "arc_easy": {
-      "acc": 0.6982323232323232,
-      "acc_norm": 0.6965488215488216,
+      "acc": 0.6978114478114478,
+      "acc_norm": 0.6919191919191919,
       "complete": true,
       "context_truncated_choices": 0,
       "evaluated": 2376,
       "expected": 2376
     },
     "hellaswag": {
-      "acc": 0.34773949412467636,
-      "acc_norm": 0.4204341764588727,
+      "acc": 0.3466440948018323,
+      "acc_norm": 0.42182832105158335,
       "complete": true,
       "context_truncated_choices": 0,
       "evaluated": 10042,
@@ -191,27 +192,42 @@
     },
     "piqa": {
       "acc": 0.7002176278563657,
-      "acc_norm": 0.7018498367791077,
+      "acc_norm": 0.6991294885745375,
       "complete": true,
       "context_truncated_choices": 0,
       "evaluated": 1838,
       "expected": 1838
     }
   },
-  "complete": true,
+  "fresh_test": {
+    "formatting": {
+      "correct": 11,
+      "count": 24
+    },
+    "ownership": {
+      "correct": 7,
+      "count": 8
+    },
+    "revisions": {
+      "correct": 29,
+      "count": 40
+    }
+  },
   "ifeval": {
     "loose": {
-      "instruction_accuracy": 0.3489208633093525,
+      "instruction_accuracy": 0.35851318944844124,
       "instructions": 834,
-      "prompt_accuracy": 0.21626617375231053,
+      "prompt_accuracy": 0.2199630314232902,
       "prompts": 541
     },
     "strict": {
-      "instruction_accuracy": 0.33573141486810554,
+      "instruction_accuracy": 0.3393285371702638,
       "instructions": 834,
-      "prompt_accuracy": 0.20702402957486138,
+      "prompt_accuracy": 0.21256931608133087,
       "prompts": 541
     }
   },
-  "model_sha256": "ac5dfb8ff92fac5c89b2f3f8fb7f962b19654e65363a1b9eaa7f599e80ef9cfa"
+  "ifeval_token_limited": 135,
+  "model": "Solstice-2-175M",
+  "weight_sha256": "262ffe66533226fe4d9b7455eea24d016a24a1588d7dba758d02c866a8089c50"
 }

@@ -1,0 +1,23 @@
+{
+  "examples": {
+    "chat": 60,
+    "choice": 120,
+    "instruction": 120,
+    "revision": 240
+  },
+  "revision_families": {
+    "day": 48,
+    "ownership": 48,
+    "place": 48,
+    "quantity": 48,
+    "time": 48
+  },
+  "revision_sources": {
+    "authored reference": 34,
+    "verified greedy answer": 165,
+    "verified sampled answer": 41
+  },
+  "scope": "Data counts and identities. Raw examples, sampled completions and private prompts are excluded.",
+  "teacher_sha256": "1c965201432eabfe2c700ee979a7f912037d49471bcac41563e3a4753d2fd327",
+  "training_sha256": "6752a2a66a2628d81a5086291c0a785789731da99aafe5da75080a83e994f021"
+}

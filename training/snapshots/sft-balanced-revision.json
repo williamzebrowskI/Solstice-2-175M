@@ -1,0 +1,24 @@
+{
+  "files": {
+    "pretraining/experiments/solstice_broad_chat_20261111/runtime/sft/lora_adapter.py": {
+      "file": "training/source_blobs/89006313590f7e77f6db14ca9ddb5c0e92e9952b387b8289dc8b9f662509979a.py",
+      "original_sha256": "89006313590f7e77f6db14ca9ddb5c0e92e9952b387b8289dc8b9f662509979a",
+      "packaged_sha256": "89006313590f7e77f6db14ca9ddb5c0e92e9952b387b8289dc8b9f662509979a",
+      "sanitized": false
+    },
+    "pretraining/preference/objective.py": {
+      "file": "training/source_blobs/c7696105e1de4558039de1cd6d77b57b35bc13ddbe93db0f22d1396b9a3f9595.py",
+      "original_sha256": "c7696105e1de4558039de1cd6d77b57b35bc13ddbe93db0f22d1396b9a3f9595",
+      "packaged_sha256": "c7696105e1de4558039de1cd6d77b57b35bc13ddbe93db0f22d1396b9a3f9595",
+      "sanitized": false
+    },
+    "pretraining/preference/solstice2_mixed_sft.py": {
+      "file": "training/source_blobs/33b81e0cb16aa0aa2d7653e6cfb66ff611ffb99dd6fe3f953d8e97d936835897.py",
+      "original_sha256": "33b81e0cb16aa0aa2d7653e6cfb66ff611ffb99dd6fe3f953d8e97d936835897",
+      "packaged_sha256": "33b81e0cb16aa0aa2d7653e6cfb66ff611ffb99dd6fe3f953d8e97d936835897",
+      "sanitized": false
+    }
+  },
+  "format": "opensml-source-snapshot-v1",
+  "name": "sft-balanced-revision"
+}

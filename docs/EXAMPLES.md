@@ -12,9 +12,9 @@ python inference.py --prompt "Explain how a bookmark helps, in one sentence." --
 
 | Request | Recorded greedy answer | Assessment |
 | --- | --- | --- |
-| Name the largest continent | The largest continent is the world's landmass, which is made up of the five continents. | Incorrect. The expected answer is “Asia.” |
+| Name the largest continent | The largest continent is the world's landmass. | Incorrect. The expected answer is “Asia.” |
 | Give the color of the mug on the bottom shelf | red | Correct |
-| Explain how a bookmark helps in one sentence | A bookmark helps you keep track of your reading. It keeps you organized and helps you find the right book at the right time. | Two sentences |
+| Explain how a bookmark helps in one sentence | A bookmark helps you keep track of your reading. It keeps you organized and helps you find the right book to read. | Two sentences |
 
 All three runs stopped at an end-of-turn token. [Recorded output and inference metadata](../results/public/examples.json).
 
@@ -34,8 +34,8 @@ Save this example as `messages.json`.
 python inference.py --messages-file messages.json --max-new-tokens 64 --json
 ```
 
-A usable answer keeps the book sale and foyer and replaces 10 with noon. The example supplies the first assistant message so the revision can be tested with fixed history.
+The recorded answer was “The book sale starts at noon.” It updated the time and omitted the foyer. A usable answer keeps the book sale and foyer while replacing 10 with noon. The example supplies the first assistant message so the revision can be tested with fixed history.
 
 ## Observed failure modes
 
-In the internal review, the model sometimes wrote from the wrong person's perspective when responding to someone else's good news. It also sometimes retained an old quantity or dropped an object from a revised message. Evaluate both the literal facts and the conversational intent when using the model to draft or revise text. [Internal aggregate results](EVALUATION.md#short-answer-and-conversation-checks).
+In the internal review, the model sometimes wrote from the wrong person's perspective when responding to someone else's good news. It also sometimes retained an old quantity or dropped an object from a revised message. Evaluate both the literal facts and the conversational intent when using the model to draft or revise text. [Internal aggregate results](EVALUATION.md#revision-and-conversation-checks).
