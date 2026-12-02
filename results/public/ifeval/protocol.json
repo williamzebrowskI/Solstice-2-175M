@@ -1,5 +1,5 @@
 {
-  "model_sha256": "262ffe66533226fe4d9b7455eea24d016a24a1588d7dba758d02c866a8089c50",
+  "model_sha256": "db9819fbef60c3bcd5869bed7a1fa1897d09021f5dad6be598e2ed23472586c2",
   "dataset": "google/IFEval",
   "dataset_revision": "966cd89545d6b6acfd7638bc708b98261ca58e84",
   "google_research_commit": "83f1e7b59e762648c953de751d31f75720683622",

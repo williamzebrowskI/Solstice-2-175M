@@ -39,14 +39,14 @@
       "unexpected_structure": 0
     },
     "conversation": {
-      "answer_match": 24,
-      "answer_match_with_neutral_wrapper": 24,
+      "answer_match": 26,
+      "answer_match_with_neutral_wrapper": 26,
       "clean_response": 30,
       "count": 30,
       "empty": 0,
       "natural_stop": 30,
       "repeated": 0,
-      "strict_task_success": 24,
+      "strict_task_success": 26,
       "token_limit": 0,
       "unexpected_structure": 0
     },
@@ -101,27 +101,27 @@
   },
   "caveat": "Answer match is conservative automatic scoring, not a complete semantic correctness judgment. Non-matching answers and open chat require review. Repetition detection is heuristic.",
   "objective": {
-    "answer_match": 106,
-    "answer_match_with_neutral_wrapper": 106,
+    "answer_match": 108,
+    "answer_match_with_neutral_wrapper": 108,
     "clean_response": 180,
     "count": 180,
     "empty": 0,
     "natural_stop": 180,
     "repeated": 0,
-    "strict_task_success": 106,
+    "strict_task_success": 108,
     "token_limit": 0,
     "unexpected_structure": 0
   },
   "response_control_all": {
-    "answer_match": 106,
-    "answer_match_with_neutral_wrapper": 106,
-    "clean_response": 189,
+    "answer_match": 108,
+    "answer_match_with_neutral_wrapper": 108,
+    "clean_response": 190,
     "count": 192,
     "empty": 0,
-    "natural_stop": 189,
-    "repeated": 3,
-    "strict_task_success": 106,
-    "token_limit": 3,
+    "natural_stop": 190,
+    "repeated": 2,
+    "strict_task_success": 108,
+    "token_limit": 2,
     "unexpected_structure": 0
   }
 }

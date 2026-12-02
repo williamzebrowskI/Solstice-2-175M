@@ -12,6 +12,11 @@
     "scope": "Trainer, adapter and objective. Private data and evaluation fixtures are excluded.",
     "snapshot": "training/snapshots/sft-balanced-revision.json"
   },
+  "sft-code-repair": {
+    "files": 3,
+    "scope": "Trainer, objective, and adapter. Training examples and private checks are excluded.",
+    "snapshot": "training/snapshots/sft-code-repair.json"
+  },
   "sft-update-3020": {
     "files": 19,
     "scope": "Selected training implementation preserved as inspected during packaging. Requires original workspaces and data.",

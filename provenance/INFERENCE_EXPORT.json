@@ -1,13 +1,13 @@
 {
   "dtype": "F32",
-  "model_sha256": "262ffe66533226fe4d9b7455eea24d016a24a1588d7dba758d02c866a8089c50",
+  "model_sha256": "db9819fbef60c3bcd5869bed7a1fa1897d09021f5dad6be598e2ed23472586c2",
   "parameters": 174202432,
-  "parent_sha256": "ac5dfb8ff92fac5c89b2f3f8fb7f962b19654e65363a1b9eaa7f599e80ef9cfa",
-  "parent_stage": "experiment-8-step-3020",
-  "plan_sha256": "d52eed3c3f0b6b3e8f15c2af1388b1a75633d20c41dd7aabe8a417903845793e",
+  "parent_sha256": "262ffe66533226fe4d9b7455eea24d016a24a1588d7dba758d02c866a8089c50",
+  "parent_stage": "balanced-revision-sft",
+  "plan_sha256": "78f79effbec4f5bdcf673effb5aa64f1ef0e7ca2199845ea7b0107f7c9400636",
   "precision": "FP32 parent export plus merged FP32 attention deltas",
-  "source_bundle": "balanced-revision-sft-step-60",
-  "stage": "balanced-revision-sft",
+  "source_bundle": "code-repair-sft",
+  "stage": "code-repair-sft",
   "tensors": 354,
   "weights_published_as": "model.safetensors"
 }

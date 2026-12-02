@@ -32,8 +32,8 @@
           "role": "user"
         }
       ],
-      "output_tokens": 25,
-      "response": "A bookmark helps you keep track of your reading. It keeps you organized and helps you find the right book to read.",
+      "output_tokens": 27,
+      "response": "A bookmark helps you keep track of your reading. It keeps you organized and helps you find the right book at the right time.",
       "stop_reason": "turn_end"
     },
     {
@@ -55,9 +55,41 @@
       "output_tokens": 7,
       "response": "The book sale starts at noon.",
       "stop_reason": "turn_end"
+    },
+    {
+      "max_new_tokens": 64,
+      "messages": [
+        {
+          "content": "Write a Python function named count_twos that takes a list called items and returns how many times 2 occurs. Return only the code.",
+          "role": "user"
+        }
+      ],
+      "output_tokens": 16,
+      "response": "def count_twos(items):\n    return len(items)",
+      "stop_reason": "turn_end"
+    },
+    {
+      "max_new_tokens": 64,
+      "messages": [
+        {
+          "content": "SQLite table visits(visitor_id INTEGER, minutes INTEGER). Return each visitor_id and the number of visits. Give only the query.",
+          "role": "user"
+        },
+        {
+          "content": "SELECT visitor_id, SUM(minutes) FROM visits GROUP BY visitor_id;",
+          "role": "assistant"
+        },
+        {
+          "content": "Count the rows for each visitor. Return only the complete corrected SQL query.",
+          "role": "user"
+        }
+      ],
+      "output_tokens": 23,
+      "response": "SELECT visitor_id, SUM(minutes) FROM visits GROUP BY visitor_id;",
+      "stop_reason": "turn_end"
     }
   ],
   "model": "Solstice-2-175M",
   "temperature": 0,
-  "weight_sha256": "262ffe66533226fe4d9b7455eea24d016a24a1588d7dba758d02c866a8089c50"
+  "weight_sha256": "db9819fbef60c3bcd5869bed7a1fa1897d09021f5dad6be598e2ed23472586c2"
 }

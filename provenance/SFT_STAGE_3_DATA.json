@@ -1,0 +1,19 @@
+{
+  "counts": {
+    "chat": 60,
+    "choice": 120,
+    "instruction": 120,
+    "python": 120,
+    "revision": 240,
+    "sql": 120
+  },
+  "direct_python": 60,
+  "direct_sql": 60,
+  "generator_sha256": "cbbec0c28f1d770847b50745fc734c7e815455a35974e4fc1c2ff97fe7bd22f3",
+  "mbpp_tests_sha256": "0259807c0abdbd06bb2ca92005b3d42ef72f485a221380a9a2684a63106b6011",
+  "repaired_python": 60,
+  "repaired_sql": 60,
+  "replay_sha256": "6752a2a66a2628d81a5086291c0a785789731da99aafe5da75080a83e994f021",
+  "scope": "Aggregate data counts and hashes. Training rows and private test prompts are excluded.",
+  "training_sha256": "007016c1ad679a8d6a566ff32031e1bdeb161675b4e2f212f0e73d1bd6df62c5"
+}

@@ -92,32 +92,32 @@
     "OpenSML/Solstice-2-175M": {
       "choices": {
         "arc_challenge": {
-          "acc": 0.3643344709897611,
-          "acc_norm": 0.39419795221843,
+          "acc": 0.3677474402730375,
+          "acc_norm": 0.3916382252559727,
           "complete": true,
           "context_truncated_choices": 0,
           "evaluated": 1172,
           "expected": 1172
         },
         "arc_easy": {
-          "acc": 0.6978114478114478,
-          "acc_norm": 0.6919191919191919,
+          "acc": 0.6944444444444444,
+          "acc_norm": 0.6927609427609428,
           "complete": true,
           "context_truncated_choices": 0,
           "evaluated": 2376,
           "expected": 2376
         },
         "hellaswag": {
-          "acc": 0.3466440948018323,
-          "acc_norm": 0.42182832105158335,
+          "acc": 0.34694284007169884,
+          "acc_norm": 0.4230233021310496,
           "complete": true,
           "context_truncated_choices": 0,
           "evaluated": 10042,
           "expected": 10042
         },
         "piqa": {
-          "acc": 0.7002176278563657,
-          "acc_norm": 0.6991294885745375,
+          "acc": 0.7013057671381937,
+          "acc_norm": 0.7002176278563657,
           "complete": true,
           "context_truncated_choices": 0,
           "evaluated": 1838,
@@ -126,19 +126,19 @@
       },
       "ifeval": {
         "loose": {
-          "instruction_accuracy": 0.35851318944844124,
+          "instruction_accuracy": 0.3609112709832134,
           "instructions": 834,
-          "prompt_accuracy": 0.2199630314232902,
+          "prompt_accuracy": 0.22920517560073936,
           "prompts": 541
         },
         "strict": {
-          "instruction_accuracy": 0.3393285371702638,
+          "instruction_accuracy": 0.34172661870503596,
           "instructions": 834,
-          "prompt_accuracy": 0.21256931608133087,
+          "prompt_accuracy": 0.21626617375231053,
           "prompts": 541
         }
       },
-      "model_sha256": "262ffe66533226fe4d9b7455eea24d016a24a1588d7dba758d02c866a8089c50"
+      "model_sha256": "db9819fbef60c3bcd5869bed7a1fa1897d09021f5dad6be598e2ed23472586c2"
     }
   },
   "scope": "Solstice-2 results from the selected checkpoint. Prior scores sourced from public release artifacts and publisher cards."

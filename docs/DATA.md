@@ -37,3 +37,7 @@ The author-controlled source code and the weights are separate artifacts with se
 ## Balanced revision stage
 
 The follow-up used 240 verified edits across five equally represented skills, 120 authored and checked instruction tasks, 60 replayed dialogue examples, and 120 continuations selected from the first fine-tune’s training pools. The continuation objective matched the first fine-tune’s token predictions. Revision supervision came from verified model answers and authored references. Development and held-out checks reserved separate scenarios. [Stage 2 data counts and fingerprints](../provenance/SFT_STAGE_2_DATA.json).
+
+## Coding repair stage
+
+The final stage replayed the same 540 examples and added 120 Python and 120 SQLite examples. Half of each language’s examples asked for code directly. The rest supplied an incorrect draft and feedback specifying what to fix. Authored Python references passed assertion checks, and SQLite references returned the expected results on read-only fixtures. The flawed drafts failed those checks. Development scenarios and held-out tests were separate from training. The 50-question MBPP panel was held out for evaluation. [Stage 3 counts and fingerprints](../provenance/SFT_STAGE_3_DATA.json) · [Coding checks](EVALUATION.md#coding-checks)

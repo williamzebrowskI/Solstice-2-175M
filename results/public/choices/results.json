@@ -3,17 +3,17 @@
     "files": {
       "model.safetensors": {
         "bytes": 696844242,
-        "sha256": "262ffe66533226fe4d9b7455eea24d016a24a1588d7dba758d02c866a8089c50"
+        "sha256": "db9819fbef60c3bcd5869bed7a1fa1897d09021f5dad6be598e2ed23472586c2"
       },
       "model.safetensors.json": {
-        "bytes": 1398,
-        "sha256": "ca8707dd403e457d94e7e4e757e1fcce79bec7035d24975ce30237b6692ccbcd"
+        "bytes": 1479,
+        "sha256": "cb4ef6166583de8c165b2173fdee23deb4b113c7185a2ab116b77bcd6ba8e395"
       }
     },
     "format": "sml-benchmark-snapshot-v1",
-    "parent_step": 3020,
+    "parent_step": 60,
     "phase": "SFT",
-    "source_bundle": "balanced-revision-sft-step-60",
+    "source_bundle": "code-repair-sft",
     "step": 60
   },
   "datasets": {
@@ -80,38 +80,38 @@
         "split": "validation"
       }
     },
-    "model_sha256": "262ffe66533226fe4d9b7455eea24d016a24a1588d7dba758d02c866a8089c50",
+    "model_sha256": "db9819fbef60c3bcd5869bed7a1fa1897d09021f5dad6be598e2ed23472586c2",
     "num_fewshot": 0,
     "precision": "float32"
   },
   "results": {
     "arc_challenge": {
-      "acc": 0.3643344709897611,
-      "acc_norm": 0.39419795221843,
+      "acc": 0.3677474402730375,
+      "acc_norm": 0.3916382252559727,
       "complete": true,
       "context_truncated_choices": 0,
       "evaluated": 1172,
       "expected": 1172
     },
     "arc_easy": {
-      "acc": 0.6978114478114478,
-      "acc_norm": 0.6919191919191919,
+      "acc": 0.6944444444444444,
+      "acc_norm": 0.6927609427609428,
       "complete": true,
       "context_truncated_choices": 0,
       "evaluated": 2376,
       "expected": 2376
     },
     "hellaswag": {
-      "acc": 0.3466440948018323,
-      "acc_norm": 0.42182832105158335,
+      "acc": 0.34694284007169884,
+      "acc_norm": 0.4230233021310496,
       "complete": true,
       "context_truncated_choices": 0,
       "evaluated": 10042,
       "expected": 10042
     },
     "piqa": {
-      "acc": 0.7002176278563657,
-      "acc_norm": 0.6991294885745375,
+      "acc": 0.7013057671381937,
+      "acc_norm": 0.7002176278563657,
       "complete": true,
       "context_truncated_choices": 0,
       "evaluated": 1838,

@@ -3,37 +3,42 @@
     "day": {
       "balanced": 5,
       "cases": 10,
+      "code_repair": 6,
       "initial": 5
     },
     "location": {
       "balanced": 4,
       "cases": 10,
+      "code_repair": 5,
       "initial": 3
     },
     "perspective": {
       "balanced": 3,
       "cases": 10,
+      "code_repair": 4,
       "initial": 3
     },
     "quantity": {
       "balanced": 5,
       "cases": 10,
+      "code_repair": 5,
       "initial": 5
     },
     "time": {
       "balanced": 5,
       "cases": 10,
+      "code_repair": 5,
       "initial": 2
     }
   },
-  "criterion": "Apply the change, preserve material details and perspective, and return a complete sendable message without contradictory fragments.",
-  "method": "Changed replies judged in unlabeled pairs before decoding. Identical replies inherit frozen prior judgments.",
+  "criterion": "Apply the requested edit, preserve material details and perspective, and return a complete sendable message.",
+  "method": "Changed replies judged as unlabeled pairs before decoding. Identical replies and Balanced revisions use frozen ratings.",
   "overall": {
+    "balanced": 22,
     "cases": 50,
-    "improved": 4,
-    "previous": 28,
+    "code_repair": 25,
+    "improved": 3,
     "regressed": 0,
-    "release": 18,
-    "sft": 22
+    "release": 18
   }
 }

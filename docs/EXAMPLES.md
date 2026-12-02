@@ -1,6 +1,6 @@
 # Inference examples
 
-Use the supplied native runner on Apple Silicon macOS. The examples cover a short factual answer, a question grounded in supplied text, an explicit sentence constraint, and a two-turn revision.
+Use the supplied native runner on Apple Silicon macOS. The examples cover short answers, a sentence constraint, a two-turn revision, and common errors in Python and SQL.
 
 ## Short answer and grounding
 
@@ -14,7 +14,7 @@ python inference.py --prompt "Explain how a bookmark helps, in one sentence." --
 | --- | --- | --- |
 | Name the largest continent | The largest continent is the world's landmass. | Incorrect. The expected answer is “Asia.” |
 | Give the color of the mug on the bottom shelf | red | Correct |
-| Explain how a bookmark helps in one sentence | A bookmark helps you keep track of your reading. It keeps you organized and helps you find the right book to read. | Two sentences |
+| Explain how a bookmark helps in one sentence | A bookmark helps you keep track of your reading. It keeps you organized and helps you find the right book at the right time. | Two sentences |
 
 All three runs stopped at an end-of-turn token. [Recorded output and inference metadata](../results/public/examples.json).
 
@@ -35,6 +35,10 @@ python inference.py --messages-file messages.json --max-new-tokens 64 --json
 ```
 
 The recorded answer was “The book sale starts at noon.” It updated the time and omitted the foyer. A usable answer keeps the book sale and foyer while replacing 10 with noon. The example supplies the first assistant message so the revision can be tested with fixed history.
+
+## Coding examples
+
+When asked to count how often 2 occurs in a list, the model returned `len(items)`, which counts every item. On a SQLite follow-up asking it to count rows per visitor, it repeated the draft query using `SUM(minutes)`. Both examples reached a natural end of turn. Check functional correctness separately, including responses that look like valid code. [Recorded coding examples](../results/public/examples.json) · [Held-out coding scores](EVALUATION.md#coding-checks)
 
 ## Observed failure modes
 

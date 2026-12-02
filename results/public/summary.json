@@ -4,38 +4,43 @@
       "day": {
         "balanced": 5,
         "cases": 10,
+        "code_repair": 6,
         "initial": 5
       },
       "location": {
         "balanced": 4,
         "cases": 10,
+        "code_repair": 5,
         "initial": 3
       },
       "perspective": {
         "balanced": 3,
         "cases": 10,
+        "code_repair": 4,
         "initial": 3
       },
       "quantity": {
         "balanced": 5,
         "cases": 10,
+        "code_repair": 5,
         "initial": 5
       },
       "time": {
         "balanced": 5,
         "cases": 10,
+        "code_repair": 5,
         "initial": 2
       }
     },
-    "criterion": "Apply the change, preserve material details and perspective, and return a complete sendable message without contradictory fragments.",
-    "method": "Changed replies judged in unlabeled pairs before decoding. Identical replies inherit frozen prior judgments.",
+    "criterion": "Apply the requested edit, preserve material details and perspective, and return a complete sendable message.",
+    "method": "Changed replies judged as unlabeled pairs before decoding. Identical replies and Balanced revisions use frozen ratings.",
     "overall": {
+      "balanced": 22,
       "cases": 50,
-      "improved": 4,
-      "previous": 28,
+      "code_repair": 25,
+      "improved": 3,
       "regressed": 0,
-      "release": 18,
-      "sft": 22
+      "release": 18
     }
   },
   "chat": {
@@ -79,14 +84,14 @@
         "unexpected_structure": 0
       },
       "conversation": {
-        "answer_match": 24,
-        "answer_match_with_neutral_wrapper": 24,
+        "answer_match": 26,
+        "answer_match_with_neutral_wrapper": 26,
         "clean_response": 30,
         "count": 30,
         "empty": 0,
         "natural_stop": 30,
         "repeated": 0,
-        "strict_task_success": 24,
+        "strict_task_success": 26,
         "token_limit": 0,
         "unexpected_structure": 0
       },
@@ -141,67 +146,124 @@
     },
     "caveat": "Answer match is conservative automatic scoring, not a complete semantic correctness judgment. Non-matching answers and open chat require review. Repetition detection is heuristic.",
     "objective": {
-      "answer_match": 106,
-      "answer_match_with_neutral_wrapper": 106,
+      "answer_match": 108,
+      "answer_match_with_neutral_wrapper": 108,
       "clean_response": 180,
       "count": 180,
       "empty": 0,
       "natural_stop": 180,
       "repeated": 0,
-      "strict_task_success": 106,
+      "strict_task_success": 108,
       "token_limit": 0,
       "unexpected_structure": 0
     },
     "response_control_all": {
-      "answer_match": 106,
-      "answer_match_with_neutral_wrapper": 106,
-      "clean_response": 189,
+      "answer_match": 108,
+      "answer_match_with_neutral_wrapper": 108,
+      "clean_response": 190,
       "count": 192,
       "empty": 0,
-      "natural_stop": 189,
-      "repeated": 3,
-      "strict_task_success": 106,
-      "token_limit": 3,
+      "natural_stop": 190,
+      "repeated": 2,
+      "strict_task_success": 108,
+      "token_limit": 2,
       "unexpected_structure": 0
     }
   },
   "choices": {
     "arc_challenge": {
-      "acc": 0.3643344709897611,
-      "acc_norm": 0.39419795221843,
+      "acc": 0.3677474402730375,
+      "acc_norm": 0.3916382252559727,
       "complete": true,
       "context_truncated_choices": 0,
       "evaluated": 1172,
       "expected": 1172
     },
     "arc_easy": {
-      "acc": 0.6978114478114478,
-      "acc_norm": 0.6919191919191919,
+      "acc": 0.6944444444444444,
+      "acc_norm": 0.6927609427609428,
       "complete": true,
       "context_truncated_choices": 0,
       "evaluated": 2376,
       "expected": 2376
     },
     "hellaswag": {
-      "acc": 0.3466440948018323,
-      "acc_norm": 0.42182832105158335,
+      "acc": 0.34694284007169884,
+      "acc_norm": 0.4230233021310496,
       "complete": true,
       "context_truncated_choices": 0,
       "evaluated": 10042,
       "expected": 10042
     },
     "piqa": {
-      "acc": 0.7002176278563657,
-      "acc_norm": 0.6991294885745375,
+      "acc": 0.7013057671381937,
+      "acc_norm": 0.7002176278563657,
       "complete": true,
       "context_truncated_choices": 0,
       "evaluated": 1838,
       "expected": 1838
     }
   },
+  "coding": {
+    "balanced_sha256": "262ffe66533226fe4d9b7455eea24d016a24a1588d7dba758d02c866a8089c50",
+    "comparison": {
+      "balanced": {
+        "mbpp": {
+          "passed": 2,
+          "total": 50
+        },
+        "python": {
+          "passed": 3,
+          "total": 30
+        },
+        "sql": {
+          "passed": 2,
+          "total": 30
+        }
+      },
+      "code_repair": {
+        "mbpp": {
+          "passed": 5,
+          "total": 50
+        },
+        "python": {
+          "passed": 12,
+          "total": 30
+        },
+        "sql": {
+          "passed": 6,
+          "total": 30
+        }
+      }
+    },
+    "corrections": {
+      "balanced": {
+        "python": {
+          "passed": 3,
+          "total": 25
+        },
+        "sql": {
+          "passed": 6,
+          "total": 30
+        }
+      },
+      "code_repair": {
+        "python": {
+          "passed": 8,
+          "total": 25
+        },
+        "sql": {
+          "passed": 16,
+          "total": 30
+        }
+      }
+    },
+    "method": "Greedy native FP32 chat. Python assertion checks and read-only SQLite fixture checks. A natural turn ending is required.",
+    "model_sha256": "db9819fbef60c3bcd5869bed7a1fa1897d09021f5dad6be598e2ed23472586c2"
+  },
   "fresh_test": {
     "formatting": {
-      "correct": 11,
+      "correct": 15,
       "count": 24
     },
     "ownership": {
@@ -209,25 +271,25 @@
       "count": 8
     },
     "revisions": {
-      "correct": 29,
+      "correct": 33,
       "count": 40
     }
   },
   "ifeval": {
     "loose": {
-      "instruction_accuracy": 0.35851318944844124,
+      "instruction_accuracy": 0.3609112709832134,
       "instructions": 834,
-      "prompt_accuracy": 0.2199630314232902,
+      "prompt_accuracy": 0.22920517560073936,
       "prompts": 541
     },
     "strict": {
-      "instruction_accuracy": 0.3393285371702638,
+      "instruction_accuracy": 0.34172661870503596,
       "instructions": 834,
-      "prompt_accuracy": 0.21256931608133087,
+      "prompt_accuracy": 0.21626617375231053,
       "prompts": 541
     }
   },
-  "ifeval_token_limited": 135,
+  "ifeval_token_limited": 125,
   "model": "Solstice-2-175M",
-  "weight_sha256": "262ffe66533226fe4d9b7455eea24d016a24a1588d7dba758d02c866a8089c50"
+  "weight_sha256": "db9819fbef60c3bcd5869bed7a1fa1897d09021f5dad6be598e2ed23472586c2"
 }

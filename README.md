@@ -34,7 +34,7 @@ William Zebrowski · OpenSML · Research preview
 
 [Hugging Face model](https://huggingface.co/OpenSML/Solstice-2-175M) · [GitHub source](https://github.com/williamzebrowskI/Solstice-2-175M) · [Run guide](RUN_GUIDE.md) · [Technical report](docs/TECHNICAL_REPORT.md)
 
-Solstice-2-175M continued the Solstice pretraining lineage from 42.001B to 80.000B tokens. A mixed supervised fine-tune followed, then a 60-update balanced revision stage focused on editing and instruction following. Solstice-2-175M is intended for research on small language models, reproducible local inference, and evaluation.
+Solstice-2-175M continued the Solstice pretraining lineage from 42.001B to 80.000B tokens. Three supervised stages followed. The first covered reading, short dialogue, and instructions, the second focused on revisions and formatting, and the final stage taught Python functions and SQLite queries, including how to correct them after feedback. Solstice-2-175M is intended for research on small language models, reproducible local inference, and evaluation.
 
 | Property | Value |
 | --- | --- |
@@ -53,19 +53,19 @@ Each cell shows **raw / character-normalized accuracy**, in percent. The full pu
 
 | Benchmark | Solstice-2-175M | Solstice-1-175M | OpenSML-150M |
 | --- | ---: | ---: | ---: |
-| ARC Easy | **69.78 / 69.19** | 62.58 / 62.33 | 56.65 / 55.43 |
-| ARC Challenge | **36.43 / 39.42** | 29.35 / 30.89 | 26.02 / 29.52 |
-| PIQA | **70.02 / 69.91** | 66.49 / 66.21 | 64.53 / 64.09 |
-| HellaSwag | **34.66 / 42.18** | 32.85 / 39.40 | 30.55 / 33.94 |
+| ARC Easy | **69.44 / 69.28** | 62.58 / 62.33 | 56.65 / 55.43 |
+| ARC Challenge | **36.77 / 39.16** | 29.35 / 30.89 | 26.02 / 29.52 |
+| PIQA | **70.13 / 70.02** | 66.49 / 66.21 | 64.53 / 64.09 |
+| HellaSwag | **34.69 / 42.30** | 32.85 / 39.40 | 30.55 / 33.94 |
 
-The first fine-tune included 1,200 ARC Easy training examples and 4,320 PIQA training examples. The balanced revision stage used 120 train-split answer continuations to preserve the parent model’s predictions. The final ARC Easy score uses the test split, and the final PIQA score uses the public validation split. The [evaluation report](docs/EVALUATION.md) gives the split sizes, dataset revisions, and the 80B pretrained baseline.
+The first fine-tune included 1,200 ARC Easy training examples and 4,320 PIQA training examples. Each follow-up used 120 train-split answer continuations to preserve its starting model’s predictions. Final ARC scores use the test splits, and PIQA and HellaSwag use their validation splits. The evaluation report gives the split sizes, dataset revisions, and the 80B pretrained baseline. [Evaluation report](docs/EVALUATION.md)
 
 | IFEval accuracy | Solstice-2-175M | Solstice-1-175M | OpenSML-150M |
 | --- | ---: | ---: | ---: |
-| Strict prompts | **21.26%** | 17.93% | 15.16% |
-| Strict instructions | **33.93%** | 30.10% | 25.30% |
-| Loose prompts | **22.00%** | 19.22% | 15.71% |
-| Loose instructions | **35.85%** | 32.49% | 25.78% |
+| Strict prompts | **21.63%** | 17.93% | 15.16% |
+| Strict instructions | **34.17%** | 30.10% | 25.30% |
+| Loose prompts | **22.92%** | 19.22% | 15.71% |
+| Loose instructions | **36.09%** | 32.49% | 25.78% |
 
 The native IFEval run used greedy generation and a 1,024-token output cap. It evaluated 541 prompts containing 834 instructions. The OpenSML-150M release used a different chat format and a 1,280-token cap.
 
@@ -73,7 +73,11 @@ The native IFEval run used greedy generation and a 1,024-token output cap. It ev
 
 ## Conversation behavior
 
-On a blind review of 50 revision prompts, the balanced checkpoint produced **22 usable answers**, versus 18 for the first supervised fine-tune and 28 for a separate intermediate trial. It passed **29 of 40** additional revision checks and **11 of 24** format checks on held-out scenarios that use task structures similar to training. It passed 106 of 180 automatic short-answer checks, compared with 115 for the first fine-tune. It can still reverse the speaker and recipient or drop details from a draft. [Evaluation details](docs/EVALUATION.md).
+The release produced **25 usable answers out of 50** in a blind revision review, up from 22 for the balanced revision checkpoint. It passed **33 of 40** additional revision checks, **15 of 24** formatting checks, and **108 of 180** scored short-answer tasks. It can still drop details, confuse the speaker and recipient, or repeat itself in open-ended explanations. [Evaluation details](docs/EVALUATION.md)
+
+## Python and SQLite
+
+On held-out scenarios resembling the training tasks, the release solved **12 of 30** direct Python tasks and **6 of 30** direct SQLite tasks. Given a flawed draft and feedback, it corrected **8 of 25** Python functions and **16 of 30** SQLite queries. It passed **5 of 50** on the broader Python panel. Check generated code and queries against your own tests. [Coding evaluation](docs/EVALUATION.md#coding-checks)
 
 ## Run locally
 

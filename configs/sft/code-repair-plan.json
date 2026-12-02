@@ -1,0 +1,37 @@
+{
+  "adapter_implementation_sha256": "89006313590f7e77f6db14ca9ddb5c0e92e9952b387b8289dc8b9f662509979a",
+  "alpha": 8,
+  "attention_layers": 16,
+  "checkpoint_steps": [
+    12,
+    24,
+    36,
+    48,
+    60
+  ],
+  "development_sha256": "db0a11cb21b3b52c87ce355ced0769c9146002eb1c331777081f9f5d1a660948",
+  "final_lr": 7e-06,
+  "input_sha256": "d9baa845f1db016156053033988e3f2b8354fc7bde377e062590cc5b43646c78",
+  "kind_loss_weights": {
+    "python": 0.65,
+    "sql": 0.65
+  },
+  "objective": "Final assistant turn cross-entropy plus forward KL to the starting checkpoint on training continuations.",
+  "parent_sha256": "262ffe66533226fe4d9b7455eea24d016a24a1588d7dba758d02c866a8089c50",
+  "peak_lr": 2.5e-05,
+  "rank": 8,
+  "release_reference_sha256": "ac5dfb8ff92fac5c89b2f3f8fb7f962b19654e65363a1b9eaa7f599e80ef9cfa",
+  "retention_weight": 2.0,
+  "seed": 20261224,
+  "selection": "Highest number of correct development responses among candidates with at most 2 fewer natural stops than the starting checkpoint; tie-break by target NLL and then earlier checkpoint.",
+  "source_counts": {
+    "chat": 60,
+    "choice": 120,
+    "instruction": 120,
+    "python": 120,
+    "revision": 240,
+    "sql": 120
+  },
+  "training_sha256": "007016c1ad679a8d6a566ff32031e1bdeb161675b4e2f212f0e73d1bd6df62c5",
+  "updates": 60
+}

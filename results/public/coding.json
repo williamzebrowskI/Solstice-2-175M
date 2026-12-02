@@ -1,0 +1,57 @@
+{
+  "balanced_sha256": "262ffe66533226fe4d9b7455eea24d016a24a1588d7dba758d02c866a8089c50",
+  "comparison": {
+    "balanced": {
+      "mbpp": {
+        "passed": 2,
+        "total": 50
+      },
+      "python": {
+        "passed": 3,
+        "total": 30
+      },
+      "sql": {
+        "passed": 2,
+        "total": 30
+      }
+    },
+    "code_repair": {
+      "mbpp": {
+        "passed": 5,
+        "total": 50
+      },
+      "python": {
+        "passed": 12,
+        "total": 30
+      },
+      "sql": {
+        "passed": 6,
+        "total": 30
+      }
+    }
+  },
+  "corrections": {
+    "balanced": {
+      "python": {
+        "passed": 3,
+        "total": 25
+      },
+      "sql": {
+        "passed": 6,
+        "total": 30
+      }
+    },
+    "code_repair": {
+      "python": {
+        "passed": 8,
+        "total": 25
+      },
+      "sql": {
+        "passed": 16,
+        "total": 30
+      }
+    }
+  },
+  "method": "Greedy native FP32 chat. Python assertion checks and read-only SQLite fixture checks. A natural turn ending is required.",
+  "model_sha256": "db9819fbef60c3bcd5869bed7a1fa1897d09021f5dad6be598e2ed23472586c2"
+}

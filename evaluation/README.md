@@ -19,6 +19,6 @@ The released measurements use ARC Easy and ARC Challenge test, PIQA validation, 
 
 The dataset's pinned Hub configuration calls its only split `train`. These 541 prompts are held-out evaluation inputs for Solstice-2. Generation is greedy with an output cap of 1,024 tokens, no system message, no repetition penalty, and no prompt truncation. The bundled Google Research evaluator computes strict and loose scores separately with the same per-example random seed used in the recorded run. The runner checks accelerated prompt-lookup decoding against serial native generation on the first three available prompts before producing new outputs.
 
-Prompt accuracy requires every instruction on a prompt to pass. Instruction accuracy counts each of the 834 instructions individually. The recorded run reached its output cap on 135 prompts. The release includes row-indexed pass flags. Running the evaluator produces fresh generations from prompts fetched from the pinned upstream revision.
+Prompt accuracy requires every instruction on a prompt to pass. Instruction accuracy counts each of the 834 instructions individually. The recorded run reached its output cap on 125 prompts. The release includes row-indexed pass flags. Running the evaluator produces fresh generations from prompts fetched from the pinned upstream revision.
 
-The short-chat and blind-review summaries describe internal checks for the balanced checkpoint. Checkpoint selection used a separate development set. Their underlying review questions remain private.
+The short-chat, blind revision, and coding summaries describe internal checks for the release checkpoint. Checkpoint selection used a separate development set. The underlying private review questions stay in the research workspace.

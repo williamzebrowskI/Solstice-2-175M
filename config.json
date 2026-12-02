@@ -1,5 +1,5 @@
 {
-  "checkpoint": "balanced-revision-sft-step-60",
+  "checkpoint": "code-repair-sft",
   "compute_precision": "float32",
   "context_limit": 2048,
   "format": "opensml-native-chat-v1",
@@ -26,5 +26,5 @@
   "parameters": 174202432,
   "serialization": "explicit-ids-assistant-mask-v1",
   "tokenizer_fingerprint": "1194292c6d906ac19e6f01c6ad2b42825143fad426a22aa8856d903776701ecb",
-  "weight_sha256": "262ffe66533226fe4d9b7455eea24d016a24a1588d7dba758d02c866a8089c50"
+  "weight_sha256": "db9819fbef60c3bcd5869bed7a1fa1897d09021f5dad6be598e2ed23472586c2"
 }

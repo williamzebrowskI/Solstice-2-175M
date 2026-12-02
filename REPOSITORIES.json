@@ -14,5 +14,5 @@
     }
   },
   "weight_file": "model.safetensors",
-  "weight_sha256": "262ffe66533226fe4d9b7455eea24d016a24a1588d7dba758d02c866a8089c50"
+  "weight_sha256": "db9819fbef60c3bcd5869bed7a1fa1897d09021f5dad6be598e2ed23472586c2"
 }

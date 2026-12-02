@@ -2,11 +2,12 @@
 
 ## Release identity
 
-Solstice-2-175M is the merged FP32 export of the balanced revision fine-tune. Its immediate parent is the first supervised fine-tune of the final 80B pretrained model. The 80B run continued the pretrained checkpoint at 42,001,367,040 tokens. Solstice-1's subsequent chat fine-tuning belongs to a separate branch. [Release lineage](../provenance/LINEAGE.json).
+Solstice-2-175M is the merged FP32 export of the coding repair fine-tune. It starts from the balanced revision checkpoint, which started from the first supervised fine-tune of the final 80B model. The 80B run continued the pretrained checkpoint at 42,001,367,040 tokens. Solstice-1's subsequent chat fine-tuning belongs to a separate branch. [Release lineage](../provenance/LINEAGE.json).
 
 | Artifact | SHA-256 |
 | --- | --- |
-| Solstice-2-175M merged FP32 weights | `262ffe66533226fe4d9b7455eea24d016a24a1588d7dba758d02c866a8089c50` |
+| Solstice-2-175M merged FP32 weights | `db9819fbef60c3bcd5869bed7a1fa1897d09021f5dad6be598e2ed23472586c2` |
+| Balanced revision parent | `262ffe66533226fe4d9b7455eea24d016a24a1588d7dba758d02c866a8089c50` |
 | First supervised fine-tune | `ac5dfb8ff92fac5c89b2f3f8fb7f962b19654e65363a1b9eaa7f599e80ef9cfa` |
 | 80B pretrained FP32 parent | `54d1827529b1e0f3d20cfd3657abf9dbdc5b2cf0861c1bce7c4c9daf7f39978c` |
 | Tokenizer fingerprint | `1194292c6d906ac19e6f01c6ad2b42825143fad426a22aa8856d903776701ecb` |
@@ -58,4 +59,8 @@ The first-stage checkpoint at 3,020 updates scored highest on that development p
 
 The second stage used 240 revisions, 120 checked instruction tasks, 60 chat examples, and 120 train-split answer continuations. Dates, times, locations, quantities, and ownership each received 48 revision examples. An intermediate experimental checkpoint supplied 165 verified greedy answers and 41 verified sampled answers. Another 34 answers were authored and checked against the requested edit. The intermediate checkpoint contributed labels while initialization came from the first supervised fine-tune.
 
-The second stage trained attention LoRA with rank 8 and alpha 8 in the final 16 layers, with a peak learning rate of 3.5e-5 and a final rate of 1e-5. The loss combined final-assistant-turn cross-entropy with forward KL to the first fine-tune on train-split continuations. At update 60, correct responses on the fixed development set reached 49 of 64, up from 38 for the parent. We selected this checkpoint using the development set and then ran the full evaluation. [Evaluation protocol and limits](EVALUATION.md) · [Selection record](../results/selection/balanced_revision.json).
+The second stage trained attention LoRA with rank 8 and alpha 8 in the final 16 layers, with a peak learning rate of 3.5e-5 and a final rate of 1e-5. The loss combined final-assistant-turn cross-entropy with forward KL to the first fine-tune on train-split continuations. At update 60, correct responses on the fixed development set reached 49 of 64, up from 38 for the parent. [Balanced revision selection record](../results/selection/balanced_revision.json)
+
+The third stage started from the merged balanced revision weights and replayed that stage’s full training mix. It added 120 direct coding examples and 120 corrections, split evenly between Python and SQLite. A Python assertion suite or read-only SQLite fixtures verified each target and confirmed that the flawed drafts failed. Each coding reply received 0.65 times the loss weight of a general reply. Forward KL to the balanced model on 120 training continuations kept a weight of 2. [Data provenance](DATA.md#coding-repair-stage) · [Training plan](../configs/sft/code-repair-plan.json)
+
+The third stage used rank 8 and alpha 8 attention LoRA in the final 16 layers. The learning rate peaked at 2.5e-5 and decayed to 7e-6. Update 60 answered 60 of 88 development prompts correctly, up from 49 for the parent, and ended naturally on 87. We merged the adapters into FP32 weights and ran the full benchmarks on that export. [Release selection record](../results/selection/code_repair.json) · [Evaluation protocol and limits](EVALUATION.md)

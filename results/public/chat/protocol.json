@@ -2,7 +2,7 @@
   "attention": "vanilla",
   "cases": "3fe1b15858329766a4fe532dad9d3aa1fb49f712b7b9f7443eb5049800b227ee",
   "ffn": "reference",
-  "model_sha256": "262ffe66533226fe4d9b7455eea24d016a24a1588d7dba758d02c866a8089c50",
+  "model_sha256": "db9819fbef60c3bcd5869bed7a1fa1897d09021f5dad6be598e2ed23472586c2",
   "precision": "float32",
   "prompt_truncation": false,
   "repetition_penalty": 1,
