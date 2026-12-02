@@ -89,7 +89,7 @@ On held-out scenarios resembling the training tasks, the release solved **12 of 
 
 ## Run locally
 
-Use Python 3.11 and Apple Silicon macOS. With access to the model repository, download the package and use the native runner.
+Use Python 3.11 on Apple Silicon macOS. Download the package from Hugging Face and use the native runner.
 
 ```bash
 python3.11 -m venv .venv
@@ -115,4 +115,4 @@ python inference.py --interactive
 | [Pretraining continuation chart](docs/figures/pretraining-continuation.png) | Held-out prose loss and learning rate from 42B to 80B |
 | [Machine-readable benchmark summary](results/public/summary.json) | Aggregate results for this checkpoint |
 
-The GitHub repository carries code, documentation, and release provenance. The Hugging Face package carries the merged weights and tokenizer for native inference. Author-controlled source code is available under [Apache-2.0](LICENSE). Weight distribution terms are subject to release authorization and review of upstream terms. See the [data notes](docs/DATA.md) and [source notice](SOURCE_NOTICE.md).
+The GitHub repository carries code, documentation, and release provenance. The Hugging Face package carries the merged weights and tokenizer for native inference. Author-controlled source code is available under [Apache-2.0](LICENSE). The model weights and tokenizer are available for research and evaluation. See the [data notes](docs/DATA.md) and [source notice](SOURCE_NOTICE.md).

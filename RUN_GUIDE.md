@@ -14,7 +14,7 @@ python inference.py --prompt "Name the largest continent. Give just the name." -
 python inference.py --interactive
 ```
 
-The Hugging Face account used by `hf` needs access to the model repository. In a GitHub source checkout, use `python scripts/verify_package.py --source-only` to validate the source package, then download the matching `model.safetensors` from Hugging Face if you want to run inference. The source checkout keeps weights outside Git history. The runner checks their SHA-256 against `config.json`.
+The public Hugging Face package is downloadable without signing in. In a GitHub source checkout, use `python scripts/verify_package.py --source-only` to validate the source package, then download the matching `model.safetensors` from Hugging Face if you want to run inference. The source checkout keeps weights outside Git history. The runner checks their SHA-256 against `config.json`.
 
 ```bash
 hf download OpenSML/Solstice-2-175M model.safetensors --local-dir .

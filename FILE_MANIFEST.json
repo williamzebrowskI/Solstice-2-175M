@@ -17,20 +17,20 @@
       "sha256": "e6c8866b378ff81e611e5addcdcf498d4b7a7d216e0094fe81133fef4296b7df"
     },
     "README.md": {
-      "bytes": 6379,
-      "sha256": "fce53f934bdea9c57c639127a1b68f4b89fcfb578e096bf908b23be4c5fcb677"
+      "bytes": 6341,
+      "sha256": "04f8e97774651bc9afa72759264b42fa8a46f80a9a426ebe38412a7dee4e4135"
     },
     "REPOSITORIES.json": {
       "bytes": 626,
       "sha256": "98c7a5f1ad69bda5c9dd7468f65006eaab3a56d43679ef9af09bc7f7dbfdbd54"
     },
     "RUN_GUIDE.md": {
-      "bytes": 2968,
-      "sha256": "b1033c8671ef0944f236efe4ceb3863d7061ecae8d54f3f2c41c4a2c3d0a5010"
+      "bytes": 2960,
+      "sha256": "1f1b45ca89befeb2ad700ec7c0c43d255dea3f5d542af934ce138c73c3b48961"
     },
     "SOURCE_NOTICE.md": {
-      "bytes": 503,
-      "sha256": "13739ecd979cd4c3c8c2c7b90157f96e90388bd9728e07d2f166d492b028dd42"
+      "bytes": 522,
+      "sha256": "e46614f223314bea4389588f8761fa02c034c43662eb6594380e7d782c3a14a1"
     },
     "THIRD_PARTY_NOTICES.md": {
       "bytes": 1005,
