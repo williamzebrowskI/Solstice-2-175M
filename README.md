@@ -34,7 +34,7 @@ William Zebrowski · OpenSML · Research preview
 
 [Hugging Face model](https://huggingface.co/OpenSML/Solstice-2-175M) · [GitHub source](https://github.com/williamzebrowskI/Solstice-2-175M) · [Run guide](RUN_GUIDE.md) · [Technical report](docs/TECHNICAL_REPORT.md)
 
-Solstice-2-175M continued the Solstice pretraining lineage from 42.001B to 80.000B tokens. Three supervised stages followed. The first covered reading, short dialogue, and instructions, the second focused on revisions and formatting, and the final stage taught Python functions and SQLite queries, including how to correct them after feedback. Solstice-2-175M is intended for research on small language models, reproducible local inference, and evaluation.
+Solstice-2-175M continued the Solstice pretraining lineage from 42.001B to 80.000B tokens. It is intended for research on small language models, reproducible local inference, and evaluation.
 
 | Property | Value |
 | --- | --- |
@@ -46,6 +46,14 @@ Solstice-2-175M continued the Solstice pretraining lineage from 42.001B to 80.00
 | Context | 2,048 tokens including the serialized prompt, history, and generated reply |
 | Pretraining endpoint | 80,000,057,344 processed token positions at update 610,352 |
 | Inference weights | Merged FP32 safetensors and native MLX inference |
+
+## Supervised fine-tuning
+
+| Stage | Started from | Selected update | Training focus |
+| --- | --- | ---: | --- |
+| 1. Mixed SFT | 80B pretrained base | 3,020 | Reading, short dialogue, instructions, and revisions |
+| 2. Balanced revisions | Mixed SFT | 60 | Editing and formatting, with dialogue and knowledge replay |
+| 3. Coding repair | Balanced revisions | 60 | Direct Python and SQLite tasks and corrections after feedback, with replay |
 
 ## Benchmarks
 

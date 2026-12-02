@@ -27,17 +27,16 @@ All listed sources used their training split. DCLM-Edu and the Stack-Edu code so
 
 The run applied exact and normalized near-match filtering between tracked training and evaluation prompts. Earlier research used related model variants and benchmark feedback. Screening covers the tracked examples. Broader semantic overlap and exposure during pretraining remain unmeasured. [Fine-tuning data record](../provenance/SFT_DATA.json) · [Benchmark splits and protocol](EVALUATION.md).
 
+## Training data by stage
+
+| Stage | Training data | Checks and records |
+| --- | --- | --- |
+| 1. Mixed SFT | The reading, science, chat, and instruction sources listed above. | Tracked examples were screened for overlap with evaluation prompts. [Source counts and splits](../provenance/SFT_DATA.json) |
+| 2. Balanced revisions | 240 verified edits across five equally represented skills, 120 authored and checked instruction tasks, 60 replayed dialogue examples, and 120 continuations from the first fine-tune’s training pools. The continuation objective matched its token predictions. | Verified model answers and authored references supplied supervision. Development and held-out checks used separate scenarios. [Data counts and fingerprints](../provenance/SFT_STAGE_2_DATA.json) |
+| 3. Coding repair | Replayed the 540 examples from Balanced revisions and added 120 Python and 120 SQLite examples. Half asked for code directly. Half supplied a flawed draft and feedback. | Authored references passed Python assertions or SQLite checks over read-only fixtures. Flawed drafts failed. Development scenarios, held-out tasks, and the 50-question MBPP panel were separate from training. [Data counts and fingerprints](../provenance/SFT_STAGE_3_DATA.json) · [Coding checks](EVALUATION.md#coding-checks) |
+
 ## Source terms and redistribution
 
 The RACE dataset card specifies non-commercial research use and includes restrictions on commercial use of contexts and derived data. The SciQ dataset card records CC BY-NC 3.0. These terms are material to reviewing distribution of the weights and downstream use. [RACE licensing information](https://huggingface.co/datasets/ehovy/race#licensing-information) · [SciQ dataset card](https://huggingface.co/datasets/allenai/sciq).
 
 The author-controlled source code and the weights are separate artifacts with separate terms. The package documents source identifiers and aggregate counts. Raw training examples, conversational source rows, and private evaluation prompts are excluded. Consult the pinned upstream versions and terms before reconstructing any training set.
-
-
-## Balanced revision stage
-
-The follow-up used 240 verified edits across five equally represented skills, 120 authored and checked instruction tasks, 60 replayed dialogue examples, and 120 continuations selected from the first fine-tune’s training pools. The continuation objective matched the first fine-tune’s token predictions. Revision supervision came from verified model answers and authored references. Development and held-out checks reserved separate scenarios. [Stage 2 data counts and fingerprints](../provenance/SFT_STAGE_2_DATA.json).
-
-## Coding repair stage
-
-The final stage replayed the same 540 examples and added 120 Python and 120 SQLite examples. Half of each language’s examples asked for code directly. The rest supplied an incorrect draft and feedback specifying what to fix. Authored Python references passed assertion checks, and SQLite references returned the expected results on read-only fixtures. The flawed drafts failed those checks. Development scenarios and held-out tests were separate from training. The 50-question MBPP panel was held out for evaluation. [Stage 3 counts and fingerprints](../provenance/SFT_STAGE_3_DATA.json) · [Coding checks](EVALUATION.md#coding-checks)

@@ -2,7 +2,7 @@
 
 ## Release identity
 
-Solstice-2-175M is the merged FP32 export of the coding repair fine-tune. It starts from the balanced revision checkpoint, which started from the first supervised fine-tune of the final 80B model. The 80B run continued the pretrained checkpoint at 42,001,367,040 tokens. Solstice-1's subsequent chat fine-tuning belongs to a separate branch. [Release lineage](../provenance/LINEAGE.json).
+Solstice-2-175M is the merged FP32 export of the Coding repair stage in the [post-training table](#post-training). The 80B run continued the pretrained checkpoint at 42,001,367,040 tokens. Solstice-1's subsequent chat fine-tuning belongs to a separate branch. [Release lineage](../provenance/LINEAGE.json)
 
 | Artifact | SHA-256 |
 | --- | --- |
@@ -39,28 +39,20 @@ The configured continuation mix allocated 80% of tokens to prose, 15% to Python 
 
 ## Post-training
 
-The first supervised fine-tuning run started from the final pretrained weights. It combined gold-answer likelihood and multiple-choice ranking, assistant-only conversation and instruction supervision, and paired revision examples. Agreement-filtered distribution-matching losses used reference checkpoints for selected targets.
+| Stage | Started from | Training mix and objective | Adapter and learning rate |
+| --- | --- | --- | --- |
+| 1. Mixed SFT | Final 80B pretrained weights | Gold-answer likelihood, multiple-choice ranking, assistant-only supervision, paired revisions, and agreement-filtered distribution matching. The mix included reading, science, grounded responses, and dialogue. It added 1,280 checked SmolTalk examples and 640 unique human-ranked OpenAssistant threads. Each selected thread was shown twice, with supervised loss on the final reply. | All 44 blocks. Attention rank 32 and alpha 64. Feed-forward rank 16 and alpha 32. Zero adapter dropout. Chat boundary rows 2 and 3 also trained. Peak learning rate 1e-4 with 8% linear warmup and cosine decay to 1.6e-5. |
+| 2. Balanced revisions | Mixed SFT merged into its FP32 pretrained parent | 240 revisions across five skills, 120 checked instruction tasks, 60 chat examples, and 120 train-split answer continuations. Date, time, location, quantity, and ownership each received 48 examples. An intermediate checkpoint supplied 165 verified greedy answers and 41 verified sampled answers. Another 34 answers were authored and checked. Final-turn cross-entropy and forward KL to Mixed SFT on the training continuations. | Attention rank 8 and alpha 8 in the final 16 layers. Peak learning rate 3.5e-5, ending at 1e-5. |
+| 3. Coding repair | Balanced revision merged FP32 weights | Replayed the full preceding mix and added 120 direct coding examples and 120 corrections, split evenly between Python and SQLite. Assertion tests or read-only SQLite fixtures verified targets and confirmed that flawed drafts failed. Each coding reply received 0.65 times the loss weight of a general reply. Forward KL to Balanced revisions retained weight 2 on 120 training continuations. | Attention rank 8 and alpha 8 in the final 16 layers. Peak learning rate 2.5e-5, ending at 7e-6. |
 
-LoRA ran across all 44 blocks with attention rank 32 and alpha 64, feed-forward rank 16 and alpha 32, and zero adapter dropout. The chat boundary token rows with IDs 2 and 3 were also trainable. The peak learning rate was 1e-4, with an 8% linear warmup and cosine decay to 1.6e-5 over 3,020 fine-tuning steps. The first-stage weights merge the learned updates into the original FP32 pretrained parent.
-
-The retained curriculum included reading and science tasks, grounded responses, short dialogue, and revisions. This run added 1,280 checked SmolTalk instruction examples and 640 unique human-ranked OpenAssistant conversation threads. Each selected OpenAssistant thread was presented twice and only its final assistant reply contributed to the supervised loss on those rows.
+[Data provenance](DATA.md#training-data-by-stage) · [Coding repair training plan](../configs/sft/code-repair-plan.json)
 
 ## How we selected the release checkpoint
 
-The checkpoint decision used a fixed composite development panel of choice accuracy, dialogue behavior, draft completion, and instruction checks. The score is a weighted selection statistic.
+| Stage | Selected update | Development result |
+| --- | ---: | --- |
+| 1. Mixed SFT | 3,020 | Weighted composite **0.53531**, up from 0.47771 at update 2,420 and 0.48519 at update 2,730. The panel measured choice accuracy, dialogue behavior, draft completion, and instruction following. |
+| 2. Balanced revisions | 60 | **49 of 64** correct, up from 38 for Mixed SFT. [Selection record](../results/selection/balanced_revision.json) |
+| 3. Coding repair | 60 | **60 of 88** correct, up from 49 for Balanced revisions. The model ended naturally on 87 prompts. [Selection record](../results/selection/code_repair.json) |
 
-| Fine-tuning steps | Development composite |
-| --- | ---: |
-| 2,420 | 0.47771 |
-| 2,730 | 0.48519 |
-| 3,020 | **0.53531** |
-
-The first-stage checkpoint at 3,020 updates scored highest on that development panel and became the parent for the balanced revision stage.
-
-The second stage used 240 revisions, 120 checked instruction tasks, 60 chat examples, and 120 train-split answer continuations. Dates, times, locations, quantities, and ownership each received 48 revision examples. An intermediate experimental checkpoint supplied 165 verified greedy answers and 41 verified sampled answers. Another 34 answers were authored and checked against the requested edit. The intermediate checkpoint contributed labels while initialization came from the first supervised fine-tune.
-
-The second stage trained attention LoRA with rank 8 and alpha 8 in the final 16 layers, with a peak learning rate of 3.5e-5 and a final rate of 1e-5. The loss combined final-assistant-turn cross-entropy with forward KL to the first fine-tune on train-split continuations. At update 60, correct responses on the fixed development set reached 49 of 64, up from 38 for the parent. [Balanced revision selection record](../results/selection/balanced_revision.json)
-
-The third stage started from the merged balanced revision weights and replayed that stage’s full training mix. It added 120 direct coding examples and 120 corrections, split evenly between Python and SQLite. A Python assertion suite or read-only SQLite fixtures verified each target and confirmed that the flawed drafts failed. Each coding reply received 0.65 times the loss weight of a general reply. Forward KL to the balanced model on 120 training continuations kept a weight of 2. [Data provenance](DATA.md#coding-repair-stage) · [Training plan](../configs/sft/code-repair-plan.json)
-
-The third stage used rank 8 and alpha 8 attention LoRA in the final 16 layers. The learning rate peaked at 2.5e-5 and decayed to 7e-6. Update 60 answered 60 of 88 development prompts correctly, up from 49 for the parent, and ended naturally on 87. We merged the adapters into FP32 weights and ran the full benchmarks on that export. [Release selection record](../results/selection/code_repair.json) · [Evaluation protocol and limits](EVALUATION.md)
+Each row reports its own development panel. We merged the Coding repair adapters into FP32 weights and ran the full benchmarks on that export. [Evaluation protocol and limits](EVALUATION.md)

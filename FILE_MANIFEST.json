@@ -17,8 +17,8 @@
       "sha256": "e6c8866b378ff81e611e5addcdcf498d4b7a7d216e0094fe81133fef4296b7df"
     },
     "README.md": {
-      "bytes": 6200,
-      "sha256": "7f95728e20ee9a0b06234b13de06284aad0ecbd3277105255df5ee6600246459"
+      "bytes": 6379,
+      "sha256": "fce53f934bdea9c57c639127a1b68f4b89fcfb578e096bf908b23be4c5fcb677"
     },
     "REPOSITORIES.json": {
       "bytes": 626,
@@ -37,8 +37,8 @@
       "sha256": "23460edf5e621440ca75f6b7b2e5f2487a3fbf4bd2e1c7b8ec286ff589371c18"
     },
     "TRAINING_AND_REPRODUCIBILITY.md": {
-      "bytes": 1714,
-      "sha256": "9949fd2e9d1c3132ce4fdcabf25e82538c5de64ad8888073c7e0dad32abb8987"
+      "bytes": 1903,
+      "sha256": "ccab02504048c89d113e445b87091d05af1cc096ec1a8cd1b3e6e80ed519f9d7"
     },
     "config.json": {
       "bytes": 886,
@@ -73,20 +73,20 @@
       "sha256": "24e8ab6166dbd6523f5477274927041d01288920d169ef5f58ff8bd3d94657ef"
     },
     "docs/DATA.md": {
-      "bytes": 5978,
-      "sha256": "557918dea30f645b9fab8f07150774ad4946306fea84cdc0c80ba75318678ba3"
+      "bytes": 6068,
+      "sha256": "5a8997b9e3d39a9d9975b2cb8c2379670c73593db0ced6c41946ab1dded15a91"
     },
     "docs/EVALUATION.md": {
-      "bytes": 6466,
-      "sha256": "a23bccf5cd689c09d38c9556272148b46f9281a63afcf73210a546c0b1ed12c4"
+      "bytes": 6664,
+      "sha256": "1626f2ba4b58de7cd43d6253eee8f6a3254e9871a53b6248dcfc3c0e432ffece"
     },
     "docs/EXAMPLES.md": {
       "bytes": 2847,
       "sha256": "06ca822be7c787801705d0496ba2fda9003cf6e856cb90435516d5385a0cab4a"
     },
     "docs/TECHNICAL_REPORT.md": {
-      "bytes": 6799,
-      "sha256": "3a0126c28ff59f3c7a2e81834c3b87ce4d95a6e40cbc2335e59af78912649f12"
+      "bytes": 5984,
+      "sha256": "1f976c007d06c459e217e369d6957dc52b7ddb4bc1d6128f97a95f8b18bbc887"
     },
     "docs/figures/benchmark-comparison.png": {
       "bytes": 48253,

@@ -20,7 +20,15 @@ The native FP32 MLX evaluator scored answer continuations zero-shot using task-s
 | PIQA | 67.14 / 67.52 | 70.13 / 70.02 | 66.49 / 66.21 | 64.53 / 64.09 |
 | HellaSwag | 33.99 / 41.08 | 34.69 / 42.30 | 32.85 / 39.40 | 30.55 / 33.94 |
 
-Values are raw / character-normalized accuracy in percent. The pretraining comparison covers all three fine-tuning stages. The comparison with prior releases also includes differences in training data and post-training recipes. The first fine-tune used labeled ARC Easy and PIQA training examples. The two follow-up stages used training continuations to match their respective starting models’ predictions. Research iterations also used benchmark feedback. The score changes describe the recorded evaluation splits and support limited claims about generalization outside them. [Training and split details](DATA.md) · [Choice scoring receipt](../results/public/choices/results.json).
+Values are raw / character-normalized accuracy in percent. The pretraining comparison covers all three fine-tuning stages. The comparison with prior releases also includes differences in training data and post-training recipes.
+
+| Stage | Training exposure relevant to these evaluations |
+| --- | --- |
+| 1. Mixed SFT | Included 1,200 labeled ARC Easy and 4,320 labeled PIQA training examples. |
+| 2. Balanced revisions | Used 120 train-split continuations to match Mixed SFT predictions. |
+| 3. Coding repair | Replayed those continuations to match Balanced revisions predictions. |
+
+Research iterations also used benchmark feedback. The score changes describe the recorded evaluation splits and support limited claims about generalization outside them. [Training and split details](DATA.md#training-data-by-stage) · [Choice scoring receipt](../results/public/choices/results.json)
 
 ## IFEval
 
